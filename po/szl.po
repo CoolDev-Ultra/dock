@@ -1,0 +1,792 @@
+# Silesian translation for plank
+# Copyright (c) 2020 Rosetta Contributors and Canonical Ltd 2020
+# This file is distributed under the same license as the plank package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2020.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2020-02-25 01:57+0000\n"
+"Last-Translator: Grzegorz Kulik <Unknown>\n"
+"Language-Team: Silesian <szl@li.org>\n"
+"Language: szl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+"X-Launchpad-Export-Date: 2020-02-26 05:48+0000\n"
+"X-Generator: Launchpad (build 9eff1c37c1740693bdcba94d8f8c608164af5689)\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Cołkym prosty"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded je rozwidlynie ôryginalnego projektu Plank, co dŏwŏ prostõ "
+"dokã dlŏ ôbsadzeniŏ biōrek X11. Pokõd rozwijanie zaczãło sie ze skupiyniym "
+"na Cinnamon, terŏzki aktywnie ôbsugujymy wicy ôbsadzeń biōrek, tyż MATE i "
+"Xfce. Wayland niy ma terŏzki ôbsugiwaniŏ."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Jako jeji tyż poprzedniczka, Plank Reloaded mo za cyl być nojprostszõ dokõ "
+"na planecie, dŏwajõncõ ino to, co doka trza i absolutnie nic wiyncyj. Ôna "
+"tyż ôstŏwŏ biblioteką, kerõ idzie rozszerzyć, coby zrychtować ôstatnie "
+"programy doki ze wiyncyj zaawansowanymi funkcyjami."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Doka ze tymatym Matte"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Nasztalowania wynzdrzeniŏ"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Nasztalowania zachowaniŏ"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Nasztalowania dokletōw"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Doka"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Tymat:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Pozycyjo:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Lewo"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Prawo"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Wiyrch"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Spodek"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Na aktywnym pokŏzywaczu:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Interwał badaniŏ w sekundach dlŏ wykrywaniŏ aktywnego pokŏzywacza"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Wyrōwnanie:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Wypołniynie"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Poczōntek"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Kōniec"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Na postrzodku"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Na głōwnym ekranie:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Ôdstymp ôd postrzodka rantu ekranu we procyntach"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Wyrōwnanie ikōn:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Srogość ikōn:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Powiynkszynie ikōn:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Srogość szczeliny:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Ôbszar ekranu:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Mōnitor używo cołkigo ekranu. Ôbszar roboczy ôstawio plac na inksze panele. "
+"Autōmatycznie wybiyro podle twojigo desktopu."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Autōmatycznie"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Mōnitor"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Ôbszar roboczy"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Wyglōnd"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Intelikrycie"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Autokrycie"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Unikej zmaksymalizowanego ôkna"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Unikej ôkna"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Unikej aktywnego ôkna"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Kryj dok"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Ôpōźniynie krycio:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Ôpōźniynie krycio doku we ms"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Ôpōźniynie pokazowanio:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Ôpōźniynie pokazowanio doku we ms"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Ciśniynie pokazowanio:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Zarzōndzanie elymyntami"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Pokoż niyprzipniynte:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Ôgranicz do placu roboczego:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Podskŏzki zaszaltowane:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Pedzejzdrzynie ôkyn:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Ôpōźniynie pedzejzdrzynio:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Ôpōźniynie pokazowanio pedzejzdrzynio ôkyn we ms"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Srogość pedzejzdrzynio:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Nojwiynkszŏ szyrokość pedzejzdrzynio ôkna we pikselach"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Zablokuj ikōny:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Przymocuj doklety:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Przymocuj zbiory:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Przeniyś na plac roboczy:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Przi aktywowaniu ôkna, kere je na inkszym placu roboczym, przeniyś je na "
+"teroźny plac roboczy zamiast przełōnczać sie na plac roboczy ôkna."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Zachowanie"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Docklety"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Niyjne aplikacyje dostympne"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Aplikacyje"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Edytuj myni"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Ôbier włŏsnõ ikōnã"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Wrōć do dōmyślnyj ikōny"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Wiylkie ikōny"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Ôbier włŏsnõ ikōnã"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Pociep"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Ôbier"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Zbiory ôbrŏzkōw"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Niyznane"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Prosto sztartnij jakykolwiek ze swojich aplikacyji."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Niyjnij bateryje"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Bateryjõ"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Niy znod żŏdnych bateryjōw"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Feler szukaniŏ bateryjōw"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Bateryjo"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Pokŏzuje informacyje ô bateryjach"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Szufladka je terŏzki prŏzdnŏ."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Wyczyść"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Śledź zaznaczynie myszōm"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Śledź ôbrŏzki"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Zaszaltuj śledzyni szufladki"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Maksymalnŏ wielość wpisōw"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Ôbrŏzek"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Ôstŏwiŏ niydowne wpisy szufladki."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Ôbrŏzek (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Cy_frowy zygŏr"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24-godzinny _zygŏr"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Pokoż _datõ"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Zygŏr"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Kera je godzina?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Kalyndŏrz"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "Procesor: %.1f%% | Pamiynć: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Mōnitor CPU"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Dowej pozōr na tyn CPU. A jak sie wybije ze ramy..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Pokoż biōrek"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Biōrek"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Pokoż swōj biōrek."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Powiadōmiynia"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "terŏzki"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d minuta nazŏd"
+msgstr[1] "%d minuty nazŏd"
+msgstr[2] "%d minut nazŏd"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d godzina nazŏd"
+msgstr[1] "%d godziny nazŏd"
+msgstr[2] "%d godzin nazŏd"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Zaszaltuj _wygasanie"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Pokoż _wielość"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Pokoż _przychodnistyczne"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Wyczyść powiadōmiynia"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Prosty doklet powiadōmiyniy."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Niyjne elymynty w kōszu"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u elymynt w kōszu"
+msgstr[1] "%u elymynty w kōszu"
+msgstr[2] "%u elymyntōw w kōszu"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Wyprŏżnić wszyjske elymynty ze kōsza?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Wszyjske elymynty w kōszu bydōm na zawdy skasowane."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Pociep"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Wyprŏżnij _kōsz"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Pusć, coby przesunōńć do kōsza"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Ôtwōrz kōsz"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Kōsz"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Ôbezdrzij swōj kōsz!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Sztyl"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Kreska"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Pōnkt"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Plac"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Ôdwrōć farba"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Separator"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Ino separator."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Robotne placu"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Robotny plac %d ze %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Robotny plac %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Żywe pedzejzdrzynie"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Graficzny przelōnczŏcz robotnych placōw."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Pusć, coby przidać do doki"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr "Tōmŏczynie na ślōnski"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "Trzim we do_ku"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "Za_wrzij wszyjsko"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "Za_wrzij"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Ściepnij, żeby ôtworzić ze %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Ôpcyje wynzdrzeniŏ"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "Ô_twōrz w przeglōndarce zbiorōw"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Ôpcyje wynzdrzeniŏ"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_OK"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Zortuj podle:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Miano"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Zorta"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Srogość"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Data zrychtowaniŏ"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Data zmiany"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Sztyl:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Prosty"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Kafel"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Wiylkie ikōny:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Pokoż schowane zbiory:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Ôtwōrz"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Ôtwō_rz katalog zawiyrajōncy"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Prŏzdny katalog"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Pusć tukej aplikacyje abo zbiory"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Dostōń pōmoc ô_nline..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "_Przetōmacz ta aplikacyjõ..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Nasztalowania"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Ô programie"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Wylyź"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Preferyncyje"
+
+#~ msgid "dock"
+#~ msgstr "doka"
+
+#~ msgid "launch"
+#~ msgstr "uruchōm"
+
+#~ msgid "panel"
+#~ msgstr "panel"
+
+#~ msgid "start"
+#~ msgstr "poczōntek"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Programiści Plank Reloaded"
+
+#~ msgid ""
+#~ "Plank is meant to be the simplest dock on the planet. The goal is to "
+#~ "provide just what a dock needs and absolutely nothing more."
+#~ msgstr ""
+#~ "Plank mo być nojprostszym dokym na świecie. Cyl to je dać ino to, co dok "
+#~ "potrzebuje i nic wiyncyj."
+
+#~ msgid ""
+#~ "It is, however, a library which can be extended to create other dock "
+#~ "programs with more advanced features. Thus, Plank is the underlying "
+#~ "technology for Docky (starting in version 3.0.0) and aims to provide all "
+#~ "the core features while Docky extends it to add fancier things like "
+#~ "Docklets, painters, settings dialogs, etc."
+#~ msgstr ""
+#~ "Je to ale bibliotyka, co może być rozszyrzōno do tworzynio nowych dokōw "
+#~ "ze srogszymi funkcyjami. Beztōż Plank to je technologijo, co spiyro Docky "
+#~ "(ôd wersyje 3.0.0) i chce dać wszyjske podstawowe funkcyje, a Docky "
+#~ "rozszyrzo je, żeby przidać fajniyjsze rzeczy, jak Docklety, tymaty, ôkna "
+#~ "sztelōnkōw itp."

@@ -1,0 +1,776 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-10-30 22:56\n"
+"Last-Translator: \n"
+"Language-Team: Vietnamese\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: vi\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Vẫn cực kỳ đơn giản"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded là một nhánh của dự án Plank ban đầu, cung cấp một thanh dock "
+"đơn giản cho môi trường desktop X11. Mặc dù việc phát triển ban đầu tập "
+"trung vào Cinnamon, hiện nay chúng tôi tích cực hỗ trợ nhiều môi trường "
+"desktop khác bao gồm MATE và Xfce. Wayland chưa được hỗ trợ tại thời điểm "
+"này."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Giống như phiên bản tiền nhiệm, Plank Reloaded hướng đến việc trở thành "
+"thanh dock đơn giản nhất trên hành tinh, chỉ cung cấp những gì một thanh "
+"dock cần và không cần gì thêm cả. Nó cũng vẫn là một thư viện có thể được mở "
+"rộng để tạo ra các chương trình dock khác với nhiều tính năng nâng cao hơn."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Thanh Dock với chủ đề Matte"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Tùy chỉnh giao diện"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Tùy chỉnh hành vi"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Tùy chỉnh thanh Dock"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Thanh Dock"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Giao diện:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Vị trí:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Bên trái"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Bên phải"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Trên cùng"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Dưới cùng"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Trên màn hình hoạt động:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr ""
+"Khoảng thời gian dò tìm (tính bằng giây) cho việc phát hiện màn hình đang "
+"hoạt động"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Canh lề:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Điền"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Đầu"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Cuối"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Giữa"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Trên màn hình chính:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Độ lệch tính theo phần trăm từ trung tâm của cạnh màn hình"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Sắp xếp các biểu tượng:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Kích cỡ biểu tượng:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Phóng to biểu tượng:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Kích cỡ khoảng cách:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Vùng màn hình:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Màn hình sử dụng toàn bộ hiển thị. Vùng làm việc chừa chỗ cho các bảng điều "
+"khiển khác. Tự động chọn theo môi trường của bạn."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Tự động"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Màn hình"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Vùng làm việc"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Diện mạo"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Ẩn thông minh"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Tự động ẩn"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Tránh cửa sổ tối đa hóa"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Né cửa sổ"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Tránh cửa sổ đang hoạt động"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Ẩn thanh Dock"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Thời gian trễ trước khi ẩn:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Thời gian trễ tính bằng ms trước khi ẩn thanh Dock"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Thời gian trễ để hiện:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Thời gian trễ tính bằng ms trước khi hiện thanh Dock"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Làm nổi bật khi nhấn:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Quản lí biểu tượng"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Hiển thị các mục chưa được ghim:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Giới hạn vùng làm việc:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Bật chú giải công cụ:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Xem trước cửa sổ:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Thời gian trễ để xem trước:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Thời gian trễ tính bằng ms trước khi hiện bản xem trước cửa sổ"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Kích cỡ xem trước:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Chiều rộng tối đa của bản xem trước cửa sổ tính bằng điểm ảnh"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Khóa biểu tượng:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Ghim Docklets:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Tập tin được ghim:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Đưa đến vùng làm việc:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Khi kích hoạt một cửa sổ nằm trên vùng làm việc khác, hãy di chuyển cửa sổ "
+"đó đến vùng làm việc hiện tại thay vì chuyển sang vùng làm việc của cửa sổ."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Hành động"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Tiện ích"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Không có ứng dụng nào khả dụng"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Ứng dụng"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Chỉnh sửa Menu"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Chọn biểu tượng tùy chỉnh"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Khôi phục về biểu tượng ban đầu"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Biểu tượng lớn"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Chọn biểu tượng tùy chỉnh"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Hủy"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Chọn"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Tập tin hình ảnh"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Không xác định"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Đơn giản là bắt đầu với bất kì ứng dụng nào của bạn."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Không có pin"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Pin"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Không tìm thấy pin"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Lỗi khi tìm pin"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Pin"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Hiển thị thông tin pin"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Bảng nhớ tạm hiện đang trống."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Xóa"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Theo dõi lựa chọn chuột"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Theo dõi hình ảnh"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Bật theo dõi bảng nhớ tạm"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Mục Tối đa"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Hình ảnh"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Giữ các mục nhập bảng nhớ tạm gần đây."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Hình ảnh (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Đồng hồ k_ỹ thuật số"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "Đồng hồ_ 24-Giờ"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Hiện _Ngày"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Đồng hồ"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Hiện tại là mấy giờ?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Lịch"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "CPU: %.1f%% | Bộ nhớ: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Giám sát CPU"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Hãy theo dõi CPU đó. Và khi nó hoạt động quá mức..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Hiển thị Màn hình chính"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Màn hình chính"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Hiển thị Màn hình chính của bạn."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Thông báo"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "mới đây"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d phút trước"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d giờ trước"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Bật _Thời gian hết hạn"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Hiển thị _Số lượng"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Hiển thị _Tạm thời"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Xoá thông báo"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Tiện ích thông báo đơn giản trên thanh Dock."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Không có mục nào trong Thùng rác"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u mục trong Thùng rác"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Xóa tất cả các mục khỏi Thùng rác?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Tất cả các mục trong Thùng rác sẽ bị xóa vĩnh viễn."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Hủy"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Làm sạch _Thùng rác"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Thả để di chuyển Thùng rác"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Mở Thùng rác"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Thùng rác"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Hãy kiểm tra thùng rác của bạn!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Kiểu"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Đường kẻ"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Chấm"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Khoảng trắng"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Đảo ngược màu"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Dấu phân cách"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Chỉ là một dải phân cách."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Không gian làm việc"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Không gian làm việc %d trong số %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Không gian làm việc %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Xem trước thời gian thực"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Một trình chuyển đổi không gian làm việc."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Kéo để thêm vào thanh dock"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad contributions:\n"
+"Daniel Roussielle https://launchpad.net/~daniel21102003\n"
+"Hoang Duong Bao \n"
+"https://launchpad.net/~baohd\n"
+"Rico Tzschichholz\n"
+"https://launchpad.net/~ricotz\n"
+"Minh\n"
+"https://launchpad.net/~mr-minh256\n"
+"Nguyen Doan\n"
+"https://launchpad.net/~nguyendoan1508"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "_Gắn vào thanh Dock"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "Đó_ng tất cả"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Đóng"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Thả để mở với %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Tùy chọn xem"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "_Mở thư mục"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Tùy chọn Xem"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_OK"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Sắp xếp theo:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Tên"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Loại"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Kích thước"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Ngày tạo"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Ngày sửa đổi"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Kiểu dáng:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Đơn giản"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Ngói"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Biểu tượng lớn:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Hiển thị tập tin ẩn:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Mở"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Mở _thư mục chứa"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Thư mục trống"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Thả ứng dụng hoặc tập tin ở đây"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "_Trợ giúp trực tuyến..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "_Dịch ứng dụng..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Tùy chỉnh"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Giới thiệu"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Thoát"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Tùy chỉnh"
+
+#~ msgid "dock"
+#~ msgstr "thanh Dock"
+
+#~ msgid "launch"
+#~ msgstr "khởi chạy"
+
+#~ msgid "panel"
+#~ msgstr "bảng điều khiển"
+
+#~ msgid "start"
+#~ msgstr "đầu"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Các Nhà Phát Triển Plank Reloaded"

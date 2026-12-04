@@ -1,0 +1,772 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 21:49\n"
+"Last-Translator: \n"
+"Language-Team: Esperanto\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: eo\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Ankoraŭ simple simpla"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded estas forko de la origina Plank projekto, provizante simplan "
+"doksistemon por X11 labortablaj medioj. Kvankam evoluo komenciĝis kun fokuso "
+"sur Cinnamon, ni nun aktive subtenas plurajn labortablajn mediojn inkluzive "
+"MATE kaj Xfce. Wayland ne estas subtenata nun."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Kiel ĝia antaŭulo, Plank Reloaded celas esti la plej simpla doksistemo sur "
+"la planedo, provizante nur tion, kion doksistemo bezonas kaj absolute nenion "
+"pli. Ĝi ankaŭ restas biblioteko kiu povas esti etendita por krei aliajn "
+"doksistemajn programojn kun pli altnivelajn funkciojn."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Doksistemo kun Matte etoso"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Aspektaj Agordoj"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Kondutaj Agordoj"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Doksistemaj Agordoj"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Doksistemo"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Etoso:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Pozicio:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Maldekstre"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Dekstre"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Supre"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Malsupre"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Sur Aktiva Ekrano:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Enketa intervalo en sekundoj por aktiva ekrana detekto"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Ĝisrandigo:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Plenigi"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Starto"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Fino"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Centro"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Sur Ĉefa Ekrano:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Deŝovo en elcento de la centro de la ekranrando"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Piktograma Ĝisrandigo:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Piktograma Grando:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Piktograma Zomo:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Interspaca Grando:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Ekrana areo:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Ekrano uzas la tutan ekranon. Labora areo lasas spacon por aliaj paneloj. "
+"Aŭtomata elektas laŭ via labortablo."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Aŭtomata"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Ekrano"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Labora areo"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Aspekto"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Inteligenta kaŝo"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Aŭtomate kaŝi"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Eviti maksimumigitan fenestron"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Fenestra Evito"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Eviti aktivan fenestron"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Kaŝi Doksistemon"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Kaŝa Prokrasto:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Prokrasto en ms antaŭ kaŝi la doksistemon"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Malkaŝa Prokrasto:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Prokrasto en ms antaŭ montri la doksistemon"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Prema Malkaŝo:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Ero-Administrado"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Montri Malfiksitajn:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Limigi al Laborspaco:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Ŝpruchelpiloj Ŝaltitaj:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Fenestraj Antaŭrigardoj:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Antaŭrigarda Prokrasto:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Prokrasto en ms antaŭ montri la fenestrajn antaŭrigardojn"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Antaŭrigarda Grando:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Plej granda larĝo de fenestra antaŭrigardo en rastrumeroj"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Ŝlosi Piktogramojn:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Ankri Doksistemojn:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Ankri Dosierojn:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Movi al laborspaco:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Je aktivigo de fenestro situanta en alia laborspaco, movu ĝin al la aktuala "
+"laborspaco anstataŭ ŝanĝi al la laborspaco de la fenestro."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Konduto"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Doksistemoj"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Neniuj aplikaĵoj disponeblaj"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Aplikaĵoj"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Redakti Menuon"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Elekti Propran Piktogramon"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Restarigi al Defaŭlta Piktogramo"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Grandaj Piktogramoj"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Elekti Propran Piktogramon"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Nuligi"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Elekti"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Bildaj Dosieroj"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Nekonata"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Simple lanĉu iun ajn el viaj aplikaĵoj."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Neniu baterio"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Baterioj"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Neniuj baterioj trovitaj"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Eraro trovante bateriojn"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Baterio"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Montras baterian informon"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Tondujo estas nun malplena."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Viŝi"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Spuri Musan Elektaĵojn"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Spuri Bildojn"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Ŝalti Tondujan Spuradon"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Maksimumaj Enskriboj"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Bildo"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Konservi lastatempajn tondujajn enskribojn."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Bildo (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Di_gita Horloĝo"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24-Hora _Horloĝo"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Montri _Daton"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Horloĝo"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Kioma horo estas?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Kalendaro"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "CPU: %.1f%% | Memoro: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "CPU Monitoro"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Gardu okulon sur tiu CPU. Kaj kiam ĝi eksertas..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Montri Labortablon"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Labortablo"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Montri vian Labortablon."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Sciigoj"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "ĵus nun"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "antaŭ %d minuto"
+msgstr[1] "antaŭ %d minutoj"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "antaŭ %d horo"
+msgstr[1] "antaŭ %d horoj"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Ŝalti _Eksvalidiĝon"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Montri _Nombron"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Montri _Pasemantan"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Viŝi Sciigojn"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Simpla sciiga doksistemo."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Neniuj eroj en Rubujo"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u ero en Rubujo"
+msgstr[1] "%u eroj en Rubujo"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Malplenigi ĉiujn erojn el Rubujo?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Ĉiuj eroj en la Rubujo estos daŭre forigitaj."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Nuligi"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Malplenigi _Rubujon"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Demetu por movi al Rubujo"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Malfermi Rubujon"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Rubujo"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Rigardu vian rubujon!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Stilo"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Linio"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Punkto"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Spaco"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Inversigi Koloron"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Apartigilo"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Nur apartigilo."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Laborspacoj"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Laborspaco %d el %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Laborspaco %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Vivaj Antaŭrigardoj"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Grafika laborspaca ŝaltilo."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Demetu por aldoni al doksistemo"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Adolfo Jayme https://launchpad.net/~fitojb\n"
+"  Eliovir https://launchpad.net/~eliovir\n"
+"  Kristjan SCHMIDT https://launchpad.net/~kristjan-eo\n"
+"  Michael Moroni https://launchpad.net/~airon90\n"
+"  Rico Tzschichholz https://launchpad.net/~ricotz"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "_Reteni en Doksistemo"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "_Fermi Ĉiujn"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Fermi"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Demetu por malfermi per %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Vidaj Agordoj"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "_Malfermi en Dosiera Legilo"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Vidaj Agordoj"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_Bone"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Ordigi Laŭ:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Nomo"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Speco"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Grando"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Dato Kreita"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Dato Modifita"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Stilo:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Simpla"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Kahelo"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Grandaj Piktogramoj:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Montri Kaŝitajn Dosierojn:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Malfermi"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Malfermi Entenantan _Dosierujon"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Malplena Dosierujo"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Demetu aplikaĵojn aŭ dosierojn ĉi tie"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Akiri _Helpon Interrete..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "_Traduki Ĉi Tiun Aplikaĵon..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Agordoj"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Pri"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Eliri"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Agordoj"
+
+#~ msgid "dock"
+#~ msgstr "doksistemo"
+
+#~ msgid "launch"
+#~ msgstr "lanĉi"
+
+#~ msgid "panel"
+#~ msgstr "panelo"
+
+#~ msgid "start"
+#~ msgstr "komenci"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "La Plank Reloaded Programistoj"

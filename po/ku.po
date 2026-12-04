@@ -1,0 +1,767 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 04:58\n"
+"Last-Translator: \n"
+"Language-Team: Kurmanji (Kurdish)\n"
+"Language: ku\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: kmr\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Hîn jî gelek hêsan e"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded ji projeya orîjînal a Plank ve hatiye çêkirin, ku dokek hêsan "
+"ji bo jîngehên sermaseyê yên X11 peyda dike. Digel ku pêşkeftina me bi "
+"girîngiyeke li ser Cinnamon dest pê kir, îro em bi çalakî gelek jîngehên "
+"sermaseyê piştgirî dikin, di nav de MATE û Xfce. Wayland di vê gavê de nayê "
+"piştgirîkirin."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Mîna pêşiyê xwe, Plank Reloaded armanca wê ye ku bibe hêsantirîn dok li ser "
+"erdê, tenê ew tişta ku dokek pê hewce ye peyda bike û ti tiştek din. Ew her "
+"wiha pirtûkxaneyek e ku dikare bê berfirehkirin ji bo afirandina bernameyên "
+"din ên dokê bi taybetmendiyên pêşketî."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Dok bi dirba Matte"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Vebijarkên xuyang"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Vebijarkên reftarê"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Vebijarkên dokletên"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Dok"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Dirb:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Cih:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Çep"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Rast"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Jor"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Jêr"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Li ser xuyangeha çalak:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Navbera kontrolê bi çirkeyan ji bo dîtina xuyangeha çalak"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Rêzkirin:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Dagire"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Destpêk"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Dawî"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Navîn"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Li ser xuyangeha sereke:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Guhertin bi sedî ji navenda qeraxa dîmenê"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Rêzkirina semboilan:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Mezinahiya sembolan:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Mezinkirin a semboilan:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Mezinahiya valahiyê:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Qada dîmenderê:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Dîmender tevahiya dîmenê bi kar tîne. Qada xebatê ji bo panelên din cih "
+"dihêle. Xweber li gorî sermaseya te hildibijêre."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Xweber"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Dîmender"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Qada xebatê"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Xuyang"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Veşartina jîr"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Xweveşartin"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Ji paceya mezin dûr bikeve"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Ji paceyan dûr bikeve"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Ji paceya çalak dûr bikeve"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Dokê veşêre"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Derengiya veşartinê:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Derengî bi ms berî veşartina dokê"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Derengiya xuyankirinê:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Derengî bi ms berî nîşandana dokê"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Xuyang bi zextê:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Rêvebiriya tiştan"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Neyên girtî nîşan bide:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Sînordar bike bo cihê karê:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Amûrên alîkariyê çalak in:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Pêşdîtinên paceyan:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Derengiya pêşdîtinê:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Derengî bi ms berî nîşandana pêşdîtinên paceyan"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Mezinahiya pêşdîtinê:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Firehiya herî mezin a pêşdîtina paceyê bi pîkselan"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Sembolan kilît bike:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Dokletên lenger bike:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Pelan lenger bike:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Bîne cihê karê:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Dema ku paceyek li cihê karekî din tê çalakkirin, li şûna derbasbûna cihê "
+"karê yê paceyê, wê bibe cihê karê yê niha."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Reftar"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Doklet"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Tu bernameyên berdest tune"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Bername"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Menûyê sererast bike"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Semboleke taybet hilbijêre"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Vegerîne sembolê standard"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Sembolên mezin"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Semboleke taybet hilbijêre"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Betal bike"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Hilbijêre"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Pelên wêneyê"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Nenas"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Bi hêsanî her bernameyeke xwe destpê bike."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Batarya tune"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Batarya"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Tu batarya nehate dîtin"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Di dîtina bataryayan de çewtî"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Batarya"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Agahiya bataryayê nîşan dide"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Panoya kopîkirinê niha vala ye."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Paqij bike"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Hilbijartinên mişkê bişopîne"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Wêneyan bişopîne"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Şopandina panoya kopîkirinê çalak bike"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Têketinên herî zêde"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Wêne"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Têketinên dawî yên panoya kopîkirinê bihêle."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Wêne (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Demjimêra dî_jîtal"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "Demjimêra 24-_demjimêrî"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "_Dîrok nîşan bide"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Demjimêr"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Saet çend e?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Salnamedar"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "CPU: %.1f%% | Bîr: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Temaşekerê CPU"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Çavê xwe li ser vê CPU bigire. Û dema ku derbasî sînorê bibe..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Sermaseyê nîşan bide"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Sermaseyê"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Sermaseyê xwe nîşan bide."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Agahdariyan"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "niha"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "berî %d xulek"
+msgstr[1] "berî %d xulekan"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "berî %d demjimêr"
+msgstr[1] "berî %d demjimêran"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "_Dawîbûnê çalak bike"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "_Hejmarê nîşan bide"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "_Demkî nîşan bide"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Agahdariyan paqij bike"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Dokleta hêsan a agahdariyan."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Di çopê de ti tişt tune"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u tişt di çopê de"
+msgstr[1] "%u tişt di çopê de"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Hemû tiştên di çopê de vala bikin?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Hemû tiştên di çopê de dê bi temamî bêne jêbirin."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Betal bike"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Çopê _vala bike"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Berîne ji bo veguhestinê bo çopê"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "Çopê _veke"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Çop"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Li çopa xwe binêre!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Şêwe"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Xêz"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Xal"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Valahî"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "Rengê _berevajî bike"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Cudaker"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Tenê cudakerek."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Cihên karê"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Cihê karê %d ji %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Cihê karê %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Pêşdîtinên zindî"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Guherkerê cihê karê yê grafîkî."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Berîne ji bo zêdekirinê li dokê"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr "Wergerandin bo Kurmancî"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "Di dokê de _bihêle"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "Hemûyan _bigire"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Bigire"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Berîne ji bo vekirinê bi %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "Vebijarkên _dîtinê"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "Di geroka _pelan de veke"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Vebijarkên dîtinê"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_Baş e"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Rêz bike li gor:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Nav"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Cure"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Mezinahî"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Dîroka afirandinê"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Dîroka guhertinê"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Şêwe:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Hêsan"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Kaxez"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Sembolên mezin:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Pelên veşartî nîşan bide:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Veke"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "_Peldanka navdêr veke"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Peldanka vala"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Bername an pelan li vir berîne"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Alîkariya _serhêl bistîne..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "Vê bernameyê _wergerîne..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Vebijark"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Der barê"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Derkeve"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Vebijark"
+
+#~ msgid "dock"
+#~ msgstr "dok"
+
+#~ msgid "launch"
+#~ msgstr "destpêkirin"
+
+#~ msgid "panel"
+#~ msgstr "panel"
+
+#~ msgid "start"
+#~ msgstr "destpêk"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Pêşdebirin ên Plank Reloaded"

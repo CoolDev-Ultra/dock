@@ -1,0 +1,793 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-10-30 22:56\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: es-ES\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Recargado"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Todavía estúpidamente simple"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Recargado es una bifurcación del proyecto original de Plank que "
+"proporciona un simple acoplamiento para entornos de escritorio X11. Mientras "
+"que el desarrollo comenzó con un enfoque en Cinnamon, ahora soportamos "
+"activamente múltiples entornos de escritorio, incluyendo MATE y Xfce. "
+"Wayland no está soportado en este momento."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Al igual que su predecesor, Plank Recargado pretende ser el muelle más "
+"simple del planeta, proporcionando justo lo que un muelle necesita y "
+"absolutamente nada más. También sigue siendo una biblioteca que se puede "
+"extender para crear otros programas de acoplamiento con características más "
+"avanzadas."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Dock con tema Matte"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Preferencias de apariencia"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Preferencias de comportamiento"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Preferencias de Docklets"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Dock"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Tema:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Posición:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Izquierda"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Derecha"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Superior"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Inferior"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "En pantalla activa:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Intervalo de sondeo en segundos para la detección de pantalla activa"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Alineación:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Rellenar"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Inicio"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Fin"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Centro"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "En pantalla principal:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Porcentaje de desplazamiento desde el centro del borde de la pantalla"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Alineación de iconos:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Tamaño de iconos:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Escala de iconos:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Tamaño del hueco:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Área de la pantalla:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Monitor usa toda la pantalla. Zona de trabajo deja espacio para otros "
+"paneles. Automático elige según el escritorio."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Automático"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Monitor"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Zona de trabajo"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Apariencia"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Ocultamiento inteligente"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Ocultar automáticamente"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Evitar ventanas maximizadas"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Esquivar ventanas"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Evadir ventana activa"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Ocultar dock"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Retardo de ocultamiento:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Retraso en ms antes de ocultar el dock"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Retraso en mostrar:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Retardo en milisegundos antes de mostrar el dock"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Presión para mostrar:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Gestión de elementos"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Mostrar iconos no anclados:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Restringir al área de trabajo:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Tooltips habilitados:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Vistas previas de ventanas:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Retardo de vista previa:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr ""
+"Retardo en milisegundos antes de mostrar las vistas previas de ventanas"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Tamaño de vista previa:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Ancho máximo de una vista previa de ventana en píxeles"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Bloquear iconos:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Anclar agregados:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Archivos de anclaje:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Traer al área de trabajo:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Al activar una ventana ubicada en otra área de trabajo, muévala al área de "
+"trabajo actual en lugar de cambiar al área de trabajo de la ventana."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Comportamiento"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Agregados"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "No hay aplicaciones disponibles"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Aplicaciones"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Editar Menú"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Elegir icono personalizado"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Restablecer al Icono Predeterminado"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Ícones Grandes"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Seleccionar icono personalizado"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Seleccionar"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Archivos de Imagen"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Desconocido"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Simplemente inicie cualquiera de sus aplicaciones."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Sin batería"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Baterías"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "No se encontraron baterías"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Error al buscar baterías"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Batería"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Muestra información sobre la batería"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "El portapapeles está vacío."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Limpiar"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Rastrear Selecciones del Ratón"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Rastrear imágenes"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Habilitar seguimiento del portapapeles"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Entradas Máximas"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Imagen"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Guarda las entradas recientes del portapapeles."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Imagen (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Reloj Di_gital"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "Reloj _de 24 horas"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Mostrar _Fecha"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Reloj"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "¿Qué hora es?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Calendario"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "CPU: %.1f%% | Memoria: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Monitor de CPU"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Vigila la CPU. Y cuando se salga de control..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Mostrar escritorio"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Escritorio"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Muestra tu escritorio."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Notificaciones"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "ahora mismo"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "hace %d minuto"
+msgstr[1] "hace %d minutos"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "hace %d hora"
+msgstr[1] "hace %d horas"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Habilitar _Expiry"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Mostrar _Contador"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Mostrar _Transitorio"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Borrar notificaciones"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Docklet de notificaciones sencillas."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "No hay elementos en la papelera"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u elemento en la papelera"
+msgstr[1] "%u elementos en la papelera"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "¿Vaciar todos los elementos de la papelera?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Todos los elementos de la papelera se eliminarán de forma permanente."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Vaciar _Papelera"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Soltar para mover a la papelera"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Abrir Papelera"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Papelera"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "¡Echa un vistazo a tu basura!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Estilo"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Línea"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Punto"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Espacio"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Invertir color"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Separador"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Solo un separador."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Espacios de trabajo"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Espacio de trabajo %d de %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Espacio de trabajo %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Vistas previas en vivo"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Un selector gráfico de espacios de trabajo."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Soltar para añadir al dock"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Contribuciones al Launchpad:\n"
+"  Adolfo Jayme https://launchpad.net/~fitojb\n"
+"  Alfredo Hernández https://launchpad.net/~aldomann\n"
+"  Alonso Vargas https://launchpad.net/~jovar06\n"
+"  Carlos https://launchpad.net/~cianurodesodio\n"
+"  David Sevilla Martín https://launchpad.net/~dsevilla192\n"
+"  Edgar De la Luz https://launchpad.net/~thundrawolf\n"
+"  Erasmo Marín https://launchpad.net/~erasmo-marin\n"
+"  Gerson Alvarado https://launchpad.net/~lewatoto\n"
+"  Javier Antonio Nisa Avila https://launchpad.net/~javiernisa\n"
+"  Jose melendez https://launchpad.net/~josemlzglz\n"
+"  Julian Bohorquez https://launchpad.net/~julianarmando\n"
+"  Luis https://launchpad.net/~luis-hr\n"
+"  Miguel https://launchpad.net/~y-mr\n"
+"  Nicolás https://launchpad.net/~lupusaurus\n"
+"  Rico Tzschichholz https://launchpad.net/~ricotz\n"
+"  Santiago https://launchpad.net/~santileortiz\n"
+"  SquareRobin https://launchpad.net/~squarerobin\n"
+"  Stefano Fierros https://launchpad.net/~stefano-fierros-ve\n"
+"  anmoya https://launchpad.net/~amoyach\n"
+"  eyko https://launchpad.net/~eykosioux\n"
+"  ezeperez26 https://launchpad.net/~ezeperez26\n"
+"  libuntu https://launchpad.net/~libuntu\n"
+"  rodrigo.kataishi https://launchpad.net/~rodrigo-kataishi-ubuntu"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "_Mantener en el dock"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "_Cerrar todo"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Cerrar"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Soltar para abrir con %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Opciones de vista"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "_Abrir en el gestor de archivos"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Ver opciones"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_OK"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Ordenar por:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Nombre"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Tipo"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Tamaño"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Fecha de Creación"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Fecha de modificación"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Estilo:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Simple"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Mosaico"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Íconos Grandes:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Mostrar archivos ocultos:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Abrir"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Abrir la _carpeta contenedora"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Directorio Vacío"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Suelte aplicaciones o archivos aquí"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Obtener _ayuda en línea..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "_Traducir esta aplicación..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Preferencias"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Acerca de"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Salir"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Preferencias"
+
+#~ msgid "dock"
+#~ msgstr "dock"
+
+#~ msgid "launch"
+#~ msgstr "lanzar"
+
+#~ msgid "panel"
+#~ msgstr "panel"
+
+#~ msgid "start"
+#~ msgstr "iniciar"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Los desarrolladores de Plank Recargado"

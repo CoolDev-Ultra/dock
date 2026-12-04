@@ -1,0 +1,771 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 03:00\n"
+"Last-Translator: \n"
+"Language-Team: Tamil\n"
+"Language: ta\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: ta\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "பிளாங்க் ரீலோடெட்"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "இன்னும் மிக எளிமையானது"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"பிளாங்க் ரீலோடெட் என்பது அசல் பிளாங்க் திட்டத்தின் ஒரு கிளை ஆகும், இது X11 டெஸ்க்டாப் "
+"சூழல்களுக்கு எளிய டாக்கை வழங்குகிறது. சினமன் மீது கவனம் செலுத்தி வளர்ச்சி தொடங்கினாலும், "
+"நாங்கள் இப்போது MATE மற்றும் Xfce உட்பட பல டெஸ்க்டாப் சூழல்களை தீவிரமாக ஆதரிக்கிறோம். இந்த "
+"நேரத்தில் Wayland ஆதரிக்கப்படவில்லை."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"அதன் முன்னோடியைப் போலவே, பிளாங்க் ரீலோடெட் கிரகத்தில் மிக எளிமையான டாக்காக இருப்பதை "
+"நோக்கமாகக் கொண்டுள்ளது, ஒரு டாக்கிற்கு தேவையானதை மட்டும் வழங்குகிறது, அதற்கு மேல் "
+"எதுவும் இல்லை. இது மேலும் மேம்பட்ட அம்சங்களுடன் பிற டாக் நிரல்களை உருவாக்க "
+"விரிவாக்கக்கூடிய ஒரு நூலகமாகவும் உள்ளது."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "மேட் தீம் கொண்ட டாக்"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "தோற்ற விருப்பத்தேர்வுகள்"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "நடத்தை விருப்பத்தேர்வுகள்"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "டாக்லெட்ஸ் விருப்பத்தேர்வுகள்"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "டாக்"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "தீம்:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "நிலை:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "இடது"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "வலது"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "மேல்"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "கீழ்"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "செயலில் உள்ள காட்சியில்:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "செயலில் உள்ள காட்சி கண்டறிதலுக்கான நொடிகளில் சரிபார்ப்பு இடைவெளி"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "சீரமைப்பு:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "நிரப்பு"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "தொடக்கம்"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "முடிவு"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "மையம்"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "முதன்மை காட்சியில்:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "திரை விளிம்பின் மையத்திலிருந்து சதவீதத்தில் ஈடுகட்டல்"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "ஐகான் சீரமைப்பு:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "ஐகான் அளவு:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "ஐகான் பெரிதாக்கல்:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "இடைவெளி அளவு:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "திரைப் பகுதி:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"மானிட்டர் முழுத் திரையையும் பயன்படுத்துகிறது. பணிப் பகுதி மற்ற பேனல்களுக்கு இடம் "
+"விடுகிறது. தானியங்கி உங்கள் டெஸ்க்டாப்பிற்கு ஏற்ப தேர்வு செய்கிறது."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "தானியங்கி"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "மானிட்டர்"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "பணிப் பகுதி"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "தோற்றம்"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "அறிவார்ந்த மறைத்தல்"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "தானாக மறைதல்"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "பெரிதாக்கப்பட்ட சாளரத்தைத் தவிர்"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "சாளரத்தைத் தவிர்"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "செயலில் உள்ள சாளரத்தைத் தவிர்"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "டாக்கை மறை"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "மறைக்கும் தாமதம்:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "டாக்கை மறைப்பதற்கு முன் ms இல் தாமதம்"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "காட்டும் தாமதம்:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "டாக்கை காட்டுவதற்கு முன் ms இல் தாமதம்"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "அழுத்தத்தால் வெளிப்படுத்து:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "உருப்படி மேலாண்மை"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "பின் செய்யப்படாததை காட்டு:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "பணிப்பரப்புக்கு கட்டுப்படுத்து:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "கருவிக்குறிப்புகள் இயக்கப்பட்டது:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "சாளர முன்னோட்டங்கள்:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "முன்னோட்ட தாமதம்:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "சாளர முன்னோட்டங்களைக் காட்டுவதற்கு முன் ms இல் தாமதம்"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "முன்னோட்ட அளவு:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "பிக்சல்களில் சாளர முன்னோட்டத்தின் அதிகபட்ச அகலம்"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "ஐகான்களை பூட்டு:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "டாக்லெட்ஸ் நங்கூரம்:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "கோப்புகள் நங்கூரம்:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "பணிப்பரப்புக்குக் கொண்டு வா:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"வேறொரு பணிப்பரப்பில் உள்ள சாளரத்தைச் செயல்படுத்தும்போது, சாளரத்தின் பணிப்பரப்புக்கு "
+"மாறுவதற்குப் பதிலாக அதைத் தற்போதைய பணிப்பரப்புக்கு நகர்த்தவும்."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "நடத்தை"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "டாக்லெட்ஸ்"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "பயன்பாடுகள் கிடைக்கவில்லை"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "பயன்பாடுகள்"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "பட்டியலைத் திருத்து"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "தனிப்பயன் ஐகானைத் தேர்ந்தெடு"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "இயல்புநிலை ஐகானுக்கு மீட்டமை"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "பெரிய ஐகான்கள்"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "தனிப்பயன் ஐகானைத் தேர்ந்தெடு"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "ரத்துசெய்"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "தேர்ந்தெடு"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "பட கோப்புகள்"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "தெரியாதது"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "உங்கள் பயன்பாடுகளில் எதையும் எளிமையாக தொடங்குங்கள்."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "பேட்டரி இல்லை"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "பேட்டரிகள்"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "பேட்டரிகள் கண்டறியப்படவில்லை"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "பேட்டரிகளைக் கண்டறிவதில் பிழை"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "பேட்டரி"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "பேட்டரி தகவலை காட்டுகிறது"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "கிளிப்போர்டு தற்போது காலியாக உள்ளது."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_அழி"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "சுட்டி தேர்வுகளை கண்காணி"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "படங்களைக் கண்காணி"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "கிளிப்போர்டு கண்காணிப்பை இயக்கு"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "அதிகபட்ச உள்ளீடுகள்"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "படம்"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "கிளிப்பி"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "சமீபத்திய கிளிப்போர்டு உள்ளீடுகளை வைத்திரு."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "படம் (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "டி_ஜிட்டல் கடிகாரம்"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24-மணி _கடிகாரம்"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "_தேதியைக் காட்டு"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "கடிகாரம்"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "இப்போது நேரம் என்ன?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "நாட்காட்டி"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "சிபியு: %.1f%% | நினைவகம்: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "CPU மானிட்டர்"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "அந்த CPU ஐ கவனியுங்கள். மற்றும் அது கட்டுப்பாட்டை இழக்கும்போது..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "டெஸ்க்டாப்பைக் காட்டு"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "டெஸ்க்டாப்"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "உங்கள் டெஸ்க்டாப்பைக் காட்டு."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "அறிவிப்புகள்"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "இப்போதுதான்"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d நிமிடத்திற்கு முன்"
+msgstr[1] "%d நிமிடங்களுக்கு முன்"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d மணி நேரத்திற்கு முன்"
+msgstr[1] "%d மணி நேரங்களுக்கு முன்"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "_காலாவதியை இயக்கு"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "_எண்ணிக்கையைக் காட்டு"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "_தற்காலிகமாக காட்டு"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "அறிவிப்புகளை அழி"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "எளிய அறிவிப்புகள் டாக்லெட்."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "குப்பையில் உருப்படிகள் இல்லை"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "குப்பையில் %u உருப்படி"
+msgstr[1] "குப்பையில் %u உருப்படிகள்"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "குப்பையிலிருந்து அனைத்து உருப்படிகளையும் காலி செய்யவா?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "குப்பையில் உள்ள அனைத்து உருப்படிகளும் நிரந்தரமாக நீக்கப்படும்."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_ரத்துசெய்"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "_குப்பையை காலி செய்"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "குப்பைக்கு நகர்த்த விடவும்"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_குப்பையைத் திற"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "குப்பை"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "உங்கள் குப்பையைப் பாருங்கள்!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_பாணி"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_கோடு"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_புள்ளி"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_இடைவெளி"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_நிறத்தை மாற்று"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "பிரிப்பான்"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "வெறும் பிரிப்பான்."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "பணிப்பரப்புகள்"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "பணிப்பரப்பு %d / %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "பணிப்பரப்பு %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_நேரடி முன்னோட்டங்கள்"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "ஒரு வரைகலை பணிப்பரப்பு மாற்றி."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "டாக்கில் சேர்க்க விடவும்"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Lakshmi Narayanan Sreethar https://launchpad.net/~lkshminarayanan\n"
+"  Rajesh Pandian M https://launchpad.net/~mrprajesh\n"
+"  Rico Tzschichholz https://launchpad.net/~ricotz\n"
+"  Shanthakumar https://launchpad.net/~shanth"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "பலகையில் வைத்துகொல் (_k)"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "அனைத்தையும் மூடு (_C)"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "மூடு (_C)"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "%s உடன் திறக்க விடவும்"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_காட்சி விருப்பங்கள்"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "கோப்பு உலாவியில் _திற"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "காட்சி விருப்பங்கள்"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_சரி"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "வரிசைப்படுத்து:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "பெயர்"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "வகை"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "அளவு"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "உருவாக்கிய தேதி"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "மாற்றிய தேதி"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "பாணி:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "எளிமையான"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "டைல்"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "பெரிய ஐகான்கள்:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "மறைக்கப்பட்ட கோப்புகளைக் காட்டு:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "திற (_O)"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "கோப்புள்ள அடைவை திற (_F)"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "காலி அடைவு"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "பயன்பாடுகள் அல்லது கோப்புகளை இங்கே விடவும்"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "ஆன்லைனில் _உதவி பெறு..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "இந்த பயன்பாட்டை _மொழிபெயர்..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_விருப்பத்தேர்வுகள்"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_பற்றி"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_வெளியேறு"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "முன்னுரிமைகள்"
+
+#~ msgid "dock"
+#~ msgstr "டாக்"
+
+#~ msgid "launch"
+#~ msgstr "தொடங்கு"
+
+#~ msgid "panel"
+#~ msgstr "பேனல்"
+
+#~ msgid "start"
+#~ msgstr "ஆரம்பம்"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "பிளாங்க் ரீலோடெட் உருவாக்குநர்கள்"

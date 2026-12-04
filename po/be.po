@@ -1,0 +1,779 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 04:30\n"
+"Last-Translator: \n"
+"Language-Team: Belarusian\n"
+"Language: be\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || n%10>=5 && n%10<=9 || "
+"n%100>=11 && n%100<=14 ? 2 : 3);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: be\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Усё яшчэ дурна проста"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded — гэта адгалінаванне арыгінальнага праекта Plank, якое "
+"прапаноўвае простую панэль для асяроддзяў працоўнага стала X11. Хоць "
+"распрацоўка пачалася з фокусам на Cinnamon, мы цяпер актыўна падтрымліваем "
+"некалькі асяроддзяў працоўнага стала, уключаючы MATE і Xfce. Wayland пакуль "
+"не падтрымліваецца."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Як і яго папярэднік, Plank Reloaded імкнецца быць самай простай панэллю на "
+"планеце, забяспечваючы толькі тое, што патрэбна панэлі і абсалютна нічога "
+"больш. Ён таксама застаецца бібліятэкай, якую можна пашырыць для стварэння "
+"іншых праграм панэлі з больш прасунутымі функцыямі."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Панэль з тэмай Matte"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Налады выгляду"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Налады паводзін"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Налады доклетаў"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Панэль"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Тэма:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Пазіцыя:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Злева"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Справа"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Уверсе"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Унізе"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "На актыўным дысплеі:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Інтэрвал апытання ў секундах для вызначэння актыўнага дысплея"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Выраўноўванне:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Запоўніць"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "У пачатку"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "У канцы"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Па цэнтры"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "На галоўным экране:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Зрух ад цэнтру экрана ў адсотках"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Выраўноўванне значкоў:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Памер значкоў:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Павелічэнне значкоў:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Памер прагалу:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Вобласць экрана:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Манітор выкарыстоўвае ўвесь экран. Працоўная вобласць пакідае месца для "
+"іншых панэляў. Аўтаматычна выбірае ў залежнасці ад асяроддзя."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Аўтаматычна"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Манітор"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Працоўная вобласць"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Выгляд"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Разумнае хаванне"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Аўтахаванне"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Хаваць пры разгорнутых вокнах"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Хаванне за вокны"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Хаваць пры актыўным акне"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Хаванне панэлі"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Затрымка хавання:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Затрымка хавання панэлі ў мілісекундах"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Затрымка паказу:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Затрымка паказу панэлі ў мілісекундах"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Выяўленне ціску:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Кіраванне элементамі"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Паказваць незамацаваныя:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Абмежаваць працоўнай прасторай:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Падказкі ўключаны:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Папярэднія прагляды вокнаў:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Затрымка папярэдняга прагляду:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Затрымка паказу папярэдніх праглядаў вокнаў у мілісекундах"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Памер папярэдняга прагляду:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Найбольшая шырыня папярэдняга прагляду акна ў пікселях"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Заблакаваць значкі:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Замацаваць доклеты:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Замацаваць файлы:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Перамясціць на працоўную прастору:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Пры актывацыі акна, размешчанага на іншай працоўнай прасторы, перамясціць "
+"яго на бягучую працоўную прастору замест пераключэння на працоўную прастору "
+"акна."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Паводзіны"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Доклеты"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Няма даступных праграм"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Праграмы"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Рэдагаваць меню"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Выбраць уласны значок"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Аднавіць стандартны значок"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Вялікія значкі"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Выбраць уласны значок"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Скасаваць"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Выбраць"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Файлы выяваў"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Невядома"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Проста запусціце любую з вашых праграм."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Няма батарэі"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Батарэі"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Батарэі не знойдзены"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Памылка пошуку батарэй"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Батарэя"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Адлюстроўвае інфармацыю аб батарэі"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Буфер абмену зараз пусты."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Ачысціць"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Сачыць за выбарам мышшу"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Сачыць за выявамі"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Уключыць адсочванне буфера абмену"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Максімум запісаў"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Выява"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Захоўвайце апошнія запісы буфера абмену."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Выява (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Лічбавы _гадзіннік"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24-гадзінны _гадзіннік"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Паказаць _дату"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Гадзіннік"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Колькі зараз часу?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Каляндар"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "ЦП: %.1f%% | Памяць: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Манітор CPU"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Сочыце за гэтым CPU. А калі ён выходзіць з-пад кантролю..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Паказаць працоўны стол"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Працоўны стол"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Паказаць ваш працоўны стол."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Апавяшчэнні"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "толькі што"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d хвіліну таму"
+msgstr[1] "%d хвіліны таму"
+msgstr[2] "%d хвілін таму"
+msgstr[3] "%d хвілін таму"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d гадзіну таму"
+msgstr[1] "%d гадзіны таму"
+msgstr[2] "%d гадзін таму"
+msgstr[3] "%d гадзін таму"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Уключыць _тэрмін дзеяння"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Паказваць _лік"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Паказваць _часовыя"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Ачысціць апавяшчэнні"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Просты доклет апавяшчэнняў."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Няма элементаў у сметніцы"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u элемент у сметніцы"
+msgstr[1] "%u элементы у сметніцы"
+msgstr[2] "%u элементаў у сметніцы"
+msgstr[3] "%u элементаў у сметніцы"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Ачысціць усе элементы са сметніцы?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Усе элементы са сметніцы будуць незваротна выдалены."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Скасаваць"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Ачысціць _сметніцу"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Адпусціце, каб перамясціць у сметніцу"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Адкрыць сметніцу"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Сметніца"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Паглядзіце на вашу сметніцу!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Стыль"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Лінія"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Кропка"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Прабел"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Інвертаваць колер"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Падзяляльнік"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Проста падзяляльнік."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Працоўныя прасторы"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Працоўная прастора %d з %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Працоўная прастора %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Жывыя папярэднія прагляды"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Графічны пераключальнік працоўных прастор."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Перацягніце, каб дадаць на панэль"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Zmicer Turok https://launchpad.net/~antikruk\n"
+"  Zmicer Turok https://launchpad.net/~zmicerturok"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "_Прымацаваць да панэлі"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "_Закрыць усё"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Закрыць"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Адпусціце, каб адкрыць у %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Параметры прагляду"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "_Адкрыць у кіраўніку файлаў"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Параметры прагляду"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_ОК"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Сартаваць па:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Назва"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Тып"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Памер"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Дата стварэння"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Дата змянення"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Стыль:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Просты"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Плітка"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Вялікія значкі:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Паказваць схаваныя файлы:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Адкрыць"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Адкрыць у _каталозе"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Пусты каталог"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Перацягніце сюды праграмы альбо файлы"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Знайсці дапамогу ў _сеціве..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "_Перакласці гэтую праграму..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Налады"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Аб праграме"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Выхад"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Налады"
+
+#~ msgid "dock"
+#~ msgstr "панэль"
+
+#~ msgid "launch"
+#~ msgstr "запуск"
+
+#~ msgid "panel"
+#~ msgstr "панэль"
+
+#~ msgid "start"
+#~ msgstr "У "
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Распрацоўшчыкі Plank Reloaded"

@@ -1,0 +1,773 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 03:45\n"
+"Last-Translator: \n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: hu\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Még mindig hülyén egyszerű"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"A Plank Reloaded az eredeti Plank projekt elágazása, amely egyszerű dokkot "
+"biztosít X11 asztali környezetekhez. Bár a fejlesztés a Cinnamon-ra "
+"összpontosítva kezdődött, most aktívan támogatunk több asztali környezetet, "
+"beleértve a MATE-t és az Xfce-t. A Wayland jelenleg nem támogatott."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Elődjéhez hasonlóan a Plank Reloaded célja, hogy a bolygó legegyszerűbb "
+"dokkja legyen, csak azt nyújtva, amire egy dokknak szüksége van, és semmi "
+"mást. Továbbá egy könyvtár marad, amely bővíthető más dokk programok "
+"létrehozásához fejlettebb funkciókkal."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Dokk Matte témával"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Megjelenési beállítások"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Viselkedési beállítások"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Dokk-kisalkalmazások beállításai"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Dokk"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Téma:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Elhelyezés:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Bal"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Jobb"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Fent"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Lent"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Aktív kijelzőn:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Lekérdezési időköz másodpercben az aktív kijelző észleléséhez"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Elrendezés:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Kitöltés"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Eleje"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Vége"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Közép"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Elsődleges képernyőn:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Eltolás százalékban a képernyőszél közepétől"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Ikon elrendezés:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Ikonméret:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Ikon nagyítása:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Térköz mérete:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Képernyőterület:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"A Monitor a teljes kijelzőt használja. A Munkaterület helyet hagy más "
+"paneleknek. Az Automatikus az asztali környezet alapján választ."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Automatikus"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Monitor"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Munkaterület"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Megjelenés"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Intelligens elrejtés"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Automatikus elrejtés"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Eltüntetés maximalizált ablak elől"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Eltüntetés ablakok elől"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Eltüntetés aktív ablak elől"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Dokk elrejtése"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Elrejtés késleltetése:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr ""
+"A késleltetés mértéke ezredmásodpercben megadva, mielőtt eltűnne a dokk"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Felfedés késleltetése:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Megjelenítés előtti várakozás ms-ban"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Felfedés nyomásra:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Elemek kezelése"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Rögzítetlenek mutatása:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Korlátozás munkaterületre:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Buboréksúgó engedélyezve:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Ablakelőnézetek:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Előnézet késleltetése:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Ablakelőnézetek megjelenítése előtti várakozás ms-ban"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Előnézet mérete:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Az ablakelőnézet legnagyobb szélessége képpontban"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Ikonok zárolása:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Kisalkalmazások rögzítése:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Fájlok rögzítése:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Áthelyezés a munkaterületre:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Egy másik munkaterületen lévő ablak aktiválásakor helyezze át azt az "
+"aktuális munkaterületre az ablak munkaterületére való váltás helyett."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Viselkedés"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Dockletek"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Nincsenek elérhető alkalmazások"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Alkalmazások"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Menü szerkesztése"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Egyéni ikon kiválasztása"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Alapértelmezett ikon visszaállítása"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Nagy ikonok"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Egyéni ikon kiválasztása"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Mégse"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Kiválaszt"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Képfájlok"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Egyszerűen indítson el bármely alkalmazást."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Nincs akkumulátor"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Akkumulátorok"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Nem található akkumulátor"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Hiba az akkumulátorok keresése közben"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Akkumulátor"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Akkumulátor információk megjelenítése"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "A vágólap jelenleg üres."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Törlés"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Egér kijelölések követése"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Képek követése"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Vágólap követés engedélyezése"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Maximum bejegyzések"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Kép"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Legutóbbi vágólap bejegyzések megőrzése."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Kép (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Di_gitális óra"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24 órás _óra"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "_Dátum megjelenítése"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Óra"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Mennyi az idő?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Naptár"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "Processzor: %.1f%% | Memória: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "CPU figyelő"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Tartsa szemmel a CPU-t. És amikor túlzásba esik..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Asztal megjelenítése"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Asztal"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Mutassa meg az asztalát."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Értesítések"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "most"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d perce"
+msgstr[1] "%d perce"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d órája"
+msgstr[1] "%d órája"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "_Lejárat engedélyezése"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "_Számláló megjelenítése"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "_Átmeneti megjelenítése"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Értesítések törlése"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Egyszerű értesítések kisalkalmazás."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Nincs elem a kukában"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u elem a kukában"
+msgstr[1] "%u elem a kukában"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Összes elem eltávolítása a kukából?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "A kukában lévő összes elem véglegesen törlődik."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Mégse"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "_Kuka ürítése"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Ejtse ide a kukába helyezéshez"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Kuka megnyitása"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Kuka"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Vessen egy pillantást a kukájába!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Stílus"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Vonal"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Pont"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Szóköz"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Szín invertálása"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Elválasztó"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Csak egy elválasztó."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Munkaterületek"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "%d. munkaterület %d-ből"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "%d. munkaterület"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Élő előnézetek"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Grafikus munkaterület-váltó."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Ragadja meg a dokkon való elhelyezéshez"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  András Bognár https://launchpad.net/~bognarandras-deactivatedaccount\n"
+"  Dienes Tamás https://launchpad.net/~mith88\n"
+"  Papp Ferenc https://launchpad.net/~pappfer\n"
+"  Rico Tzschichholz https://launchpad.net/~ricotz\n"
+"  Robert Kuszinger https://launchpad.net/~kuszinger"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "_Zárolás a dokkhoz"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "Összes _bezárása"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Bezárás"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Engedje el a %s-(v)al megnyitáshoz"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Nézet beállításai"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "Megnyitás a _fájlböngészőben"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Nézet beállításai"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_OK"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Rendezés:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Név"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Típus"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Méret"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Létrehozás dátuma"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Módosítás dátuma"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Stílus:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Egyszerű"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Csempe"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Nagy ikonok:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Rejtett fájlok megjelenítése:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "Meg_nyitás"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "_Tartalmazó mappa megnyitása"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Üres könyvtár"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Húzzon alkalmazásokat vagy fájlokat ide"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Online _súgó..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "Ezen alkalmazás _fordítása..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Beállítások"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Névjegy"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Kilépés"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Beállítások"
+
+#~ msgid "dock"
+#~ msgstr "dokk"
+
+#~ msgid "launch"
+#~ msgstr "indítás"
+
+#~ msgid "panel"
+#~ msgstr "panel"
+
+#~ msgid "start"
+#~ msgstr "start"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "A Plank Reloaded fejlesztői"

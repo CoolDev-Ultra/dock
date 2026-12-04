@@ -1,0 +1,777 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 04:12\n"
+"Last-Translator: \n"
+"Language-Team: Slovenian\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
+"n%100==4 ? 2 : 3;\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: sl\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank je bil Znova Zagnan"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Še vedno neumno preprosto"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded je razvejitev izvirnega projekta Plank, ki zagotavlja "
+"preprost dok za X11 namizna okolja. Čeprav se je razvoj začel s poudarkom na "
+"Cinnamonu, zdaj aktivno podpiramo več namiznih okolij, vključno z MATE in "
+"Xfce. Wayland trenutno ni podprt."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Kot njegov predhodnik želi Plank Reloaded biti najpreprostejši dok na "
+"planetu, ki zagotavlja točno to, kar dok potrebuje in absolutno nič več. "
+"Ostaja tudi knjižnica, ki jo je mogoče razširiti za ustvarjanje drugih "
+"programov dokov z naprednejšimi funkcijami."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Dok s temo Matte"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Nastavitve videza"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Nastavitve obnašanja"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Nastavitve dokapletov"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Sidrišče"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Tema:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Položaj:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Levo"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Desno"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Na vrhu"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Na dnu"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Na aktivnem zaslonu:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Interval spraševanja v sekundah za zaznavanje aktivnega zaslona"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Poravnava:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Zapolni"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Začetek"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Konec"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Sredinsko"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Na primarnem zaslonu:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Odmik v odstotkih od sredine roba zaslona"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Poravnava ikon:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Velikost ikon:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Povečava ikon:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Velikost razmika:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Območje zaslona:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Zaslon uporabi celotno površino zaslona. Delovna površina pusti prostor za "
+"druge pulte. Samodejno izbere glede na namizje."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Samodejno"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Zaslon"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Delovna površina"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Videz"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Inteligentno skrivanje"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Samodejno skrivanje"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Izogni se razprtemu oknu"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Izogibanje oknom"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Izogni se aktivnemu oknu"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Skrij dok"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Zakasnitev skrivanja:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Zakasnitev v ms pred skrivanjem doka"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Zakasnitev prikaza:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Zakasnitev v ms pred prikazom doka"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Pritisk za razkritje:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Upravljanje predmetov"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Prikaži nepripete:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Omeji na delovno površino:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Namigi orodij omogočeni:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Predogledi oken:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Zakasnitev predogleda:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Zakasnitev v ms pred prikazom predogledov oken"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Velikost predogleda:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Največja širina predogleda okna v slikovnih točkah"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Zakleni ikone:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Zasidraj:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Zasidraj Datoteke:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Premakni na delovno površino:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Ob aktiviranju okna na drugi delovni površini ga premakni na trenutno "
+"delovno površino namesto preklopa na delovno površino okna."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Obnašanje"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Sidrišča"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Ni razpoložljivih aplikacij"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Aplikacije"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Uredi meni"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Izberi ikono po meri"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Ponastavi na privzeto ikono"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Velike ikone"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Izberi ikono po meri"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Izberi"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Slikovne datoteke"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Neznano"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Preprosto zaženite katero koli od svojih aplikacij."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Brez baterije"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Baterije"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Baterije niso najdene"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Napaka pri iskanju baterij"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Baterija"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Prikaže informacije o bateriji"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Odložišče je trenutno prazno."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Počisti"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Sledi izbire miške"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Sledi slikam"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Dovoli Odložišče-Trackin'"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Največje število vnosov"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Slika"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Odložišče"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Ohrani nedavne vnose odložišča."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Slika (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Di_gitalna ura"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24-urna _ura"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Pokaži Datum"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Ura"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Koliko je ura?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Koledar"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "CPE: %.1f%% | Pomnilnik: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Nadzornik CPU"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Imejte oko na procesorju. In ko se izmakne nadzoru..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Prikaži namizje"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Namizje"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Prikaže vaše namizje."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Obvestila"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "pravkar"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "pred %d minuto"
+msgstr[1] "pred %d minutama"
+msgstr[2] "pred %d minutami"
+msgstr[3] "pred %d minutami"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "pred %d uro"
+msgstr[1] "pred %d urama"
+msgstr[2] "pred %d urami"
+msgstr[3] "pred %d urami"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Omogoči _potek"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Prikaži _število"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Prikaži _prehodno"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Počisti obvestila"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Preprost dokaplet za obvestila."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Ni predmetov v smetnjaku"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u predmet v smetnjaku"
+msgstr[1] "%u predmeta v smetnjaku"
+msgstr[2] "%u predmeti v smetnjaku"
+msgstr[3] "%u predmetov v smetnjaku"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Izprazni vse predmete iz smetnjaka?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Vsi predmeti v smetnjaku bodo trajno izbrisani."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Prekliči"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Izprazni _smeti"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Spusti za premik v smeti"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Odpri smeti"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Smeti"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Poglejte v svoje smeti!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Slog"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Črta"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Pika"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Presledek"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Obrni barvo"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Ločilnik"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Samo ločilnik."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Delovne površine"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Delovna površina %d od %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Delovna površina %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Predogledi v živo"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Grafični preklopnik delovnih površin."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Spustite za dodajanje na sidrišče"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Davor Poznič https://launchpad.net/~poznic-davor\n"
+"  Rico Tzschichholz https://launchpad.net/~ricotz\n"
+"  Valentin Hegediš https://launchpad.net/~valentin-hegedis"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "_Zasidraj"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "Zapri _vse"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Zapri"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Spusti za odpiranje z %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Možnosti pogleda"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "Odpri v _brskalniku datotek"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Možnosti pogleda"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_V redu"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Razvrsti po:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Imenu"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Vrsti"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Velikosti"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Datumu nastanka"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Datumu spremembe"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Slog:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Preprost"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Ploščica"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Velike ikone:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Prikaži skrite datoteke:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Odpri"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Odpri mapo z _datoteko"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Prazna mapa"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Spustite aplikacije ali datoteke sem"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "Poišči _pomoč na spletu"
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "Pr_evedi to aplikacijo"
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Nastavitve"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_O programu"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Izhod"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Možnosti"
+
+#~ msgid "dock"
+#~ msgstr "dok"
+
+#~ msgid "launch"
+#~ msgstr "zagon"
+
+#~ msgid "panel"
+#~ msgstr "plošča"
+
+#~ msgid "start"
+#~ msgstr "začetek"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Razvijalci Plank Reloaded"

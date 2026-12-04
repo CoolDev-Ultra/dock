@@ -1,0 +1,769 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plank-reloaded\n"
+"Report-Msgid-Bugs-To: https://github.com/zquestz/plank-reloaded/issues\n"
+"POT-Creation-Date: 2026-10-17 11:54-1000\n"
+"PO-Revision-Date: 2025-11-13 03:31\n"
+"Last-Translator: \n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: plank-reloaded\n"
+"X-Crowdin-Project-ID: 768623\n"
+"X-Crowdin-Language: fi\n"
+"X-Crowdin-File: plank-reloaded.pot\n"
+"X-Crowdin-File-ID: 4\n"
+
+#: data/plank.appdata.xml.in:6 data/net.launchpad.plank.desktop.in:2
+msgid "Plank Reloaded"
+msgstr "Plank Reloaded"
+
+#: data/plank.appdata.xml.in:7 data/net.launchpad.plank.desktop.in:4
+msgid "Still stupidly simple"
+msgstr "Edelleen typerästi yksinkertainen"
+
+#: data/plank.appdata.xml.in:9
+msgid ""
+"Plank Reloaded is a fork of the original Plank project, providing a simple "
+"dock for X11 desktop environments. While development began with a focus on "
+"Cinnamon, we now actively support multiple desktop environments including "
+"MATE and Xfce. Wayland is not supported at this time."
+msgstr ""
+"Plank Reloaded on alkuperäisen Plank-projektin haarautuma, joka tarjoaa "
+"yksinkertaisen telakan X11-työpöytäympäristöille. Vaikka kehitys alkoi "
+"keskittyen Cinnamoniin, tuemme nyt aktiivisesti useita työpöytäympäristöjä, "
+"mukaan lukien MATE ja Xfce. Wayland ei ole tuettu tällä hetkellä."
+
+#: data/plank.appdata.xml.in:12
+msgid ""
+"Like its predecessor, Plank Reloaded aims to be the simplest dock on the "
+"planet, providing just what a dock needs and absolutely nothing more. It "
+"also remains a library which can be extended to create other dock programs "
+"with more advanced features."
+msgstr ""
+"Kuten edeltäjänsä, Plank Reloaded pyrkii olemaan yksinkertaisin telakka "
+"maailmassa, tarjoten juuri sen mitä telakka tarvitsee eikä mitään enempää. "
+"Se on myös kirjasto, jota voidaan laajentaa luomaan muita telakkaohjelmia "
+"edistyneemmillä ominaisuuksilla."
+
+#: data/plank.appdata.xml.in:141
+msgid "Dock with Matte theme"
+msgstr "Telakka Matte-teemalla"
+
+#: data/plank.appdata.xml.in:146
+msgid "Appearance Preferences"
+msgstr "Ulkoasuasetukset"
+
+#: data/plank.appdata.xml.in:151
+msgid "Behavior Preferences"
+msgstr "Toiminta-asetukset"
+
+#: data/plank.appdata.xml.in:156
+msgid "Docklets Preferences"
+msgstr "Telakkasovelma-asetukset"
+
+#: data/net.launchpad.plank.desktop.in:3
+msgid "Dock"
+msgstr "Telakka"
+
+#: data/ui/preferences.ui:103
+msgid "Theme:"
+msgstr "Teema:"
+
+#: data/ui/preferences.ui:116
+msgid "Position:"
+msgstr "Sijainti:"
+
+#: data/ui/preferences.ui:143
+msgid "Left"
+msgstr "Vasemmalla"
+
+#: data/ui/preferences.ui:144
+msgid "Right"
+msgstr "Oikealla"
+
+#: data/ui/preferences.ui:145
+msgid "Top"
+msgstr "Ylhäällä"
+
+#: data/ui/preferences.ui:146
+msgid "Bottom"
+msgstr "Alhaalla"
+
+#: data/ui/preferences.ui:163
+msgid "On Active Display:"
+msgstr "Aktiivisella näytöllä:"
+
+#: data/ui/preferences.ui:190
+msgid "Polling interval in seconds for active display detection"
+msgstr "Kyselyn aikaväli sekunneissa aktiivisen näytön havaitsemiseen"
+
+#: data/ui/preferences.ui:207
+msgid "Alignment:"
+msgstr "Tasaus:"
+
+#: data/ui/preferences.ui:220
+msgid "Fill"
+msgstr "Täyttö"
+
+#: data/ui/preferences.ui:221 data/ui/preferences.ui:299
+msgid "Start"
+msgstr "Alku"
+
+#: data/ui/preferences.ui:222 data/ui/preferences.ui:300
+msgid "End"
+msgstr "Loppu"
+
+#: data/ui/preferences.ui:223 data/ui/preferences.ui:301
+msgid "Center"
+msgstr "Keskellä"
+
+#: data/ui/preferences.ui:239
+msgid "On Primary Display:"
+msgstr "Ensisijaisella näytöllä:"
+
+#: data/ui/preferences.ui:265
+msgid "Offset in percent from the center of the screen-edge"
+msgstr "Siirtymä prosenteissa näytön reunan keskiosasta"
+
+#: data/ui/preferences.ui:285
+msgid "Icon Alignment:"
+msgstr "Kuvakkeiden kohdistus:"
+
+#: data/ui/preferences.ui:315
+msgid "Icon Size:"
+msgstr "Kuvakekoko:"
+
+#: data/ui/preferences.ui:381
+msgid "Icon Zoom:"
+msgstr "Kuvakesuurennus:"
+
+#: data/ui/preferences.ui:395
+msgid "Gap Size:"
+msgstr "Välin koko:"
+
+#: data/ui/preferences.ui:436
+msgid "Screen Area:"
+msgstr "Näytön alue:"
+
+#: data/ui/preferences.ui:452
+msgid ""
+"Monitor uses the full display. Work Area leaves room for other panels. Auto "
+"chooses based on your desktop."
+msgstr ""
+"Näyttö käyttää koko näyttöä. Työalue jättää tilaa muille paneeleille. "
+"Automaattinen valitsee työpöydän mukaan."
+
+#: data/ui/preferences.ui:454
+msgid "Auto"
+msgstr "Automaattinen"
+
+#: data/ui/preferences.ui:455
+msgid "Monitor"
+msgstr "Näyttö"
+
+#: data/ui/preferences.ui:456
+msgid "Work Area"
+msgstr "Työalue"
+
+#: data/ui/preferences.ui:480
+msgid "Appearance"
+msgstr "Ulkoasu"
+
+#: data/ui/preferences.ui:500
+msgid "Intellihide"
+msgstr "Piilota aktiivisen ikkunan edestä"
+
+#: data/ui/preferences.ui:501
+msgid "Autohide"
+msgstr "Piilota automaattisesti"
+
+#: data/ui/preferences.ui:502
+msgid "Dodge maximized window"
+msgstr "Väistä suurennettuja ikkunoita"
+
+#: data/ui/preferences.ui:503
+msgid "Window Dodge"
+msgstr "Väistä ikkunoita"
+
+#: data/ui/preferences.ui:504
+msgid "Dodge active window"
+msgstr "Väistä aktiivista ikkunaa"
+
+#: data/ui/preferences.ui:530
+msgid "Hide Dock"
+msgstr "Piilota telakka"
+
+#: data/ui/preferences.ui:546
+msgid "Hide Delay:"
+msgstr "Piilotuksen viive:"
+
+#: data/ui/preferences.ui:560
+msgid "Delay in ms before hiding the dock"
+msgstr "Viive millisekunneissa, ennen kuin telakka piilotetaan"
+
+#: data/ui/preferences.ui:579
+msgid "Unhide Delay:"
+msgstr "Piilotuksen poistamisen viive:"
+
+#: data/ui/preferences.ui:593
+msgid "Delay in ms before showing the dock"
+msgstr "Viive millisekunneissa ennen telakan näyttämistä"
+
+#: data/ui/preferences.ui:612
+msgid "Pressure Reveal:"
+msgstr "Paljastusherkkyys:"
+
+#: data/ui/preferences.ui:639
+msgid "Item Management"
+msgstr "Kohteiden hallinta"
+
+#: data/ui/preferences.ui:658
+msgid "Show Unpinned:"
+msgstr "Näytä kiinnittämättömät:"
+
+#: data/ui/preferences.ui:685
+msgid "Restrict to Workspace:"
+msgstr "Rajoita työtilaan:"
+
+#: data/ui/preferences.ui:713
+msgid "Tooltips Enabled:"
+msgstr "Työkaluvihjeet käytössä:"
+
+#: data/ui/preferences.ui:740
+msgid "Window Previews:"
+msgstr "Ikkunoiden esikatselut:"
+
+#: data/ui/preferences.ui:767
+msgid "Preview Delay:"
+msgstr "Esikatselun viive:"
+
+#: data/ui/preferences.ui:781
+msgid "Delay in ms before showing window previews"
+msgstr "Viive millisekunneissa ennen ikkunoiden esikatselujen näyttämistä"
+
+#: data/ui/preferences.ui:800
+msgid "Preview Size:"
+msgstr "Esikatselun koko:"
+
+#: data/ui/preferences.ui:814
+msgid "Largest width of a window preview in pixels"
+msgstr "Ikkunan esikatselun suurin leveys pikseleinä"
+
+#: data/ui/preferences.ui:830
+msgid "Lock Icons:"
+msgstr "Lukitse kuvakkeet:"
+
+#: data/ui/preferences.ui:857
+msgid "Anchor Docklets:"
+msgstr "Ankkuroi telakkasovelmat:"
+
+#: data/ui/preferences.ui:884
+msgid "Anchor Files:"
+msgstr "Ankkuroi tiedostot:"
+
+#: data/ui/preferences.ui:911
+msgid "Bring to Workspace:"
+msgstr "Siirrä työtilaan:"
+
+#: data/ui/preferences.ui:928
+msgid ""
+"When activating a window located on another workspace, move it to the "
+"current workspace instead of switching to the window's workspace."
+msgstr ""
+"Kun toisessa työtilassa oleva ikkuna aktivoidaan, siirrä se nykyiseen "
+"työtilaan sen sijaan, että siirrytään ikkunan työtilaan."
+
+#: data/ui/preferences.ui:938
+msgid "Behaviour"
+msgstr "Toiminta"
+
+#: data/ui/preferences.ui:958
+msgid "Docklets"
+msgstr "Telakkasovelmat"
+
+#: docklets/Applications/ApplicationsDockItem.vala:34
+msgid "No applications available"
+msgstr "Ei sovelluksia saatavilla"
+
+#: docklets/Applications/ApplicationsDockItem.vala:53
+#: docklets/Applications/ApplicationsDocklet.vala:28
+msgid "Applications"
+msgstr "Sovellukset"
+
+#: docklets/Applications/ApplicationsDockItem.vala:341
+msgid "Edit Menu"
+msgstr "Muokkaa valikkoa"
+
+#: docklets/Applications/ApplicationsDockItem.vala:360
+#: docklets/Separator/SeparatorDockItem.vala:351
+msgid "Choose Custom Icon"
+msgstr "Valitse mukautettu kuvake"
+
+#. If custom icon is set, add option to reset to default
+#: docklets/Applications/ApplicationsDockItem.vala:368
+#: docklets/Separator/SeparatorDockItem.vala:358
+msgid "Reset to Default Icon"
+msgstr "Palauta oletuskuvake"
+
+#: docklets/Applications/ApplicationsDockItem.vala:378
+msgid "Large Icons"
+msgstr "Suuret kuvakkeet"
+
+#: docklets/Applications/ApplicationsDockItem.vala:391
+#: docklets/Separator/SeparatorDockItem.vala:284
+msgid "Select Custom Icon"
+msgstr "Valitse mukautettu kuvake"
+
+#: docklets/Applications/ApplicationsDockItem.vala:394
+#: docklets/Separator/SeparatorDockItem.vala:287
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: docklets/Applications/ApplicationsDockItem.vala:395
+#: docklets/Separator/SeparatorDockItem.vala:288
+msgid "Select"
+msgstr "Valitse"
+
+#: docklets/Applications/ApplicationsDockItem.vala:413
+#: docklets/Separator/SeparatorDockItem.vala:306
+msgid "Image Files"
+msgstr "Kuvatiedostot"
+
+#: docklets/Applications/ApplicationsDockItem.vala:532
+#: docklets/Applications/ApplicationsDockItem.vala:586
+msgid "Unknown"
+msgstr "Tuntematon"
+
+#: docklets/Applications/ApplicationsDocklet.vala:29
+msgid "Simply start any of your applications."
+msgstr "Käynnistä yksinkertaisesti mikä tahansa sovelluksistasi."
+
+#: docklets/Battery/BatteryDockItem.vala:28
+#: docklets/Battery/BatteryUPowerDockItem.vala:42
+msgid "No battery"
+msgstr "Ei akkua"
+
+#: docklets/Battery/BatteryDockItem.vala:199
+msgid "Batteries"
+msgstr "Akut"
+
+#: docklets/Battery/BatteryDockItem.vala:242
+msgid "No batteries found"
+msgstr "Akkuja ei löytynyt"
+
+#: docklets/Battery/BatteryDockItem.vala:249
+msgid "Error finding batteries"
+msgstr "Virhe akkujen etsimisessä"
+
+#: docklets/Battery/BatteryDocklet.vala:29
+msgid "Battery"
+msgstr "Akku"
+
+#: docklets/Battery/BatteryDocklet.vala:31
+msgid "Displays battery information"
+msgstr "Näyttää akkutiedot"
+
+#: docklets/Clippy/ClippyDockItem.vala:22
+msgid "Clipboard is currently empty."
+msgstr "Leikepöytä on tällä hetkellä tyhjä."
+
+#: docklets/Clippy/ClippyDockItem.vala:23
+msgid "_Clear"
+msgstr "_Tyhjennä"
+
+#: docklets/Clippy/ClippyDockItem.vala:26
+msgid "Track Mouse Selections"
+msgstr "Seuraa hiiren valintoja"
+
+#: docklets/Clippy/ClippyDockItem.vala:27
+msgid "Track Images"
+msgstr "Seuraa kuvia"
+
+#: docklets/Clippy/ClippyDockItem.vala:28
+msgid "Enable Clipboard Tracking"
+msgstr "Ota käyttöön leikepöydän seuranta"
+
+#: docklets/Clippy/ClippyDockItem.vala:29
+msgid "Maximum Entries"
+msgstr "Enimmäismerkinnät"
+
+#: docklets/Clippy/ClippyDockItem.vala:291
+#: docklets/Clippy/ClippyClipboardItem.vala:158
+msgid "Image"
+msgstr "Kuva"
+
+#: docklets/Clippy/ClippyDocklet.vala:29
+msgid "Clippy"
+msgstr "Clippy"
+
+#: docklets/Clippy/ClippyDocklet.vala:31
+msgid "Keep recent clipboard entries."
+msgstr "Säilytä viimeaikaiset leikepöytämerkinnät."
+
+#: docklets/Clippy/ClippyClipboardItem.vala:254
+#, c-format
+msgid "Image (%s)"
+msgstr "Kuva (%s)"
+
+#. Translators: strftime format for the 24h tooltip, e.g. "Tue, Jul 08 14:05"
+#: docklets/Clock/ClockDockItem.vala:241
+msgid "%a, %b %d %H:%M"
+msgstr "%a, %d %b %H:%M"
+
+#. Translators: strftime format for the 12h tooltip, e.g. "Tue, Jul 08 02:05 PM"
+#: docklets/Clock/ClockDockItem.vala:245
+msgid "%a, %b %d %I:%M %p"
+msgstr "%a, %d %b %I:%M %p"
+
+#. Translators: strftime format for the date below the digital clock, e.g. "Jul 08"
+#: docklets/Clock/ClockDockItem.vala:276
+#, c-format
+msgid "%b %d"
+msgstr "%b %d"
+
+#: docklets/Clock/ClockDockItem.vala:407
+msgid "Di_gital Clock"
+msgstr "Di_gitaalinen kello"
+
+#: docklets/Clock/ClockDockItem.vala:412
+msgid "24-Hour _Clock"
+msgstr "24 tunnin _kello"
+
+#: docklets/Clock/ClockDockItem.vala:417
+msgid "Show _Date"
+msgstr "Näytä _päivämäärä"
+
+#: docklets/Clock/ClockDocklet.vala:31
+msgid "Clock"
+msgstr "Kello"
+
+#: docklets/Clock/ClockDocklet.vala:33
+msgid "What time is it?"
+msgstr "Paljonko kello on?"
+
+#: docklets/Clock/ClockDockCalendar.vala:9
+msgid "Calendar"
+msgstr "Kalenteri"
+
+#: docklets/CPUMonitor/CPUMonitorDockItem.vala:133
+#, c-format
+msgid "CPU: %.1f%% | Mem: %.1f%%"
+msgstr "Suoritin: %.1f%% | Muisti: %.1f%%"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:29
+msgid "CPU Monitor"
+msgstr "Suoritinvalvonta"
+
+#: docklets/CPUMonitor/CPUMonitorDocklet.vala:32
+msgid "Keep an eye on that CPU. And when it gets out of line..."
+msgstr "Pidä silmällä suoritinta. Ja kun se menee yli..."
+
+#: docklets/Desktop/DesktopDockItem.vala:45
+msgid "Show Desktop"
+msgstr "Näytä työpöytä"
+
+#: docklets/Desktop/DesktopDocklet.vala:33
+msgid "Desktop"
+msgstr "Työpöytä"
+
+#: docklets/Desktop/DesktopDocklet.vala:35
+msgid "Show your Desktop."
+msgstr "Näytä työpöytäsi."
+
+#: docklets/Notifications/NotificationsDockItem.vala:313
+#: docklets/Notifications/NotificationsDocklet.vala:28
+msgid "Notifications"
+msgstr "Ilmoitukset"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1083
+msgid "just now"
+msgstr "juuri nyt"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1086
+#, c-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d minuutti sitten"
+msgstr[1] "%d minuuttia sitten"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1089
+#, c-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d tunti sitten"
+msgstr[1] "%d tuntia sitten"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1136
+msgid "Enable _Expiry"
+msgstr "Ota käyttöön _vanheneminen"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1144
+msgid "Show _Count"
+msgstr "Näytä _määrä"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1152
+msgid "Show _Transient"
+msgstr "Näytä _väliaikaiset"
+
+#: docklets/Notifications/NotificationsDockItem.vala:1168
+msgid "Clear Notifications"
+msgstr "Tyhjennä ilmoitukset"
+
+#: docklets/Notifications/NotificationsDocklet.vala:29
+msgid "Simple notifications docklet."
+msgstr "Yksinkertainen ilmoitus-telakkasovelma."
+
+#: docklets/Trash/TrashDockItem.vala:241
+msgid "No items in Trash"
+msgstr "Ei kohteita roskakorissa"
+
+#: docklets/Trash/TrashDockItem.vala:242
+#, c-format
+msgid "%u item in Trash"
+msgid_plural "%u items in Trash"
+msgstr[0] "%u kohde roskakorissa"
+msgstr[1] "%u kohdetta roskakorissa"
+
+#: docklets/Trash/TrashDockItem.vala:458
+msgid "Empty all items from Trash?"
+msgstr "Tyhjennä kaikki kohteet roskakorista?"
+
+#: docklets/Trash/TrashDockItem.vala:462
+msgid "All items in the Trash will be permanently deleted."
+msgstr "Kaikki roskakorin kohteet poistetaan pysyvästi."
+
+#: docklets/Trash/TrashDockItem.vala:463 lib/Items/FileDockItem.vala:305
+msgid "_Cancel"
+msgstr "_Peruuta"
+
+#: docklets/Trash/TrashDockItem.vala:464 docklets/Trash/TrashDockItem.vala:612
+msgid "Empty _Trash"
+msgstr "Tyhjennä _roskakori"
+
+#: docklets/Trash/TrashDockItem.vala:567
+msgid "Drop to move to Trash"
+msgstr "Pudota siirtääksesi roskakoriin"
+
+#: docklets/Trash/TrashDockItem.vala:608
+msgid "_Open Trash"
+msgstr "_Avaa roskakori"
+
+#: docklets/Trash/TrashDocklet.vala:29
+msgid "Trash"
+msgstr "Roskakori"
+
+#: docklets/Trash/TrashDocklet.vala:31
+msgid "Have a look at your trash!"
+msgstr "Katso roskakorisi!"
+
+#: docklets/Separator/SeparatorDockItem.vala:367
+msgid "_Style"
+msgstr "_Tyyli"
+
+#: docklets/Separator/SeparatorDockItem.vala:372
+msgid "_Line"
+msgstr "_Viiva"
+
+#: docklets/Separator/SeparatorDockItem.vala:382
+msgid "_Dot"
+msgstr "_Piste"
+
+#: docklets/Separator/SeparatorDockItem.vala:392
+msgid "_Space"
+msgstr "_Väli"
+
+#: docklets/Separator/SeparatorDockItem.vala:405
+#: docklets/Workspaces/WorkspacesDockItem.vala:656
+msgid "_Invert Color"
+msgstr "_Käännä väri"
+
+#: docklets/Separator/SeparatorDocklet.vala:28
+msgid "Separator"
+msgstr "Erotin"
+
+#: docklets/Separator/SeparatorDocklet.vala:29
+msgid "Just a separator."
+msgstr "Vain erotin."
+
+#. *
+#. * Returns the display name for this docklet.
+#. *
+#. * @return the docklet's name
+#.
+#: docklets/Workspaces/WorkspacesDockItem.vala:59
+#: docklets/Workspaces/WorkspacesDocklet.vala:47
+msgid "Workspaces"
+msgstr "Työtilat"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:225
+#: docklets/Workspaces/WorkspacesDockItem.vala:251
+#: docklets/Workspaces/WorkspacesDockItem.vala:263
+#, c-format
+msgid "Workspace %d of %d"
+msgstr "Työtila %d / %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:634
+#, c-format
+msgid "Workspace %d"
+msgstr "Työtila %d"
+
+#: docklets/Workspaces/WorkspacesDockItem.vala:663
+msgid "_Live Previews"
+msgstr "_Reaaliaikaiset esikatselut"
+
+#. *
+#. * Returns the description of this docklet.
+#. *
+#. * @return the docklet's description
+#.
+#: docklets/Workspaces/WorkspacesDocklet.vala:54
+msgid "A graphical workspace switcher."
+msgstr "Graafinen työtilanvaihdin."
+
+#: lib/DragManager.vala:474 lib/Items/PlaceholderDockItem.vala:51
+msgid "Drop to add to dock"
+msgstr "Tiputa lisätäksesi telakkaan"
+
+#: lib/Factories/AbstractMain.vala:449 src/Main.vala:74
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Jiri Grönroos https://launchpad.net/~jiri-gronroos\n"
+"  Rico Tzschichholz https://launchpad.net/~ricotz"
+
+#: lib/Items/ApplicationDockItem.vala:690 lib/Items/FileDockItem.vala:285
+#: lib/Items/FileDockItem.vala:405
+msgid "_Keep in Dock"
+msgstr "Pi_dä käynnistimessä"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close All"
+msgstr "Sulje kai_kki"
+
+#: lib/Items/ApplicationDockItem.vala:698
+msgid "_Close"
+msgstr "_Sulje"
+
+#: lib/Items/ApplicationDockItem.vala:822
+#, c-format
+msgid "Drop to open with %s"
+msgstr "Pudota avataksesi sovelluksella %s"
+
+#: lib/Items/FileDockItem.vala:274
+msgid "_View Options"
+msgstr "_Näyttöasetukset"
+
+#: lib/Items/FileDockItem.vala:291 lib/Items/FileDockItem.vala:568
+msgid "_Open in File Browser"
+msgstr "A_vaa tiedostonhallinnassa"
+
+#: lib/Items/FileDockItem.vala:302
+msgid "View Options"
+msgstr "Näyttöasetukset"
+
+#: lib/Items/FileDockItem.vala:306
+msgid "_OK"
+msgstr "_OK"
+
+#: lib/Items/FileDockItem.vala:320
+msgid "Sort By:"
+msgstr "Lajittele:"
+
+#: lib/Items/FileDockItem.vala:324
+msgid "Name"
+msgstr "Nimi"
+
+#: lib/Items/FileDockItem.vala:325
+msgid "Kind"
+msgstr "Tyyppi"
+
+#: lib/Items/FileDockItem.vala:326
+msgid "Size"
+msgstr "Koko"
+
+#: lib/Items/FileDockItem.vala:327
+msgid "Date Created"
+msgstr "Luomispäivä"
+
+#: lib/Items/FileDockItem.vala:328
+msgid "Date Modified"
+msgstr "Muokkauspäivä"
+
+#: lib/Items/FileDockItem.vala:332
+msgid "Style:"
+msgstr "Tyyli:"
+
+#: lib/Items/FileDockItem.vala:336
+msgid "Simple"
+msgstr "Yksinkertainen"
+
+#: lib/Items/FileDockItem.vala:337
+msgid "Tile"
+msgstr "Ruutu"
+
+#: lib/Items/FileDockItem.vala:341
+msgid "Large Icons:"
+msgstr "Suuret kuvakkeet:"
+
+#: lib/Items/FileDockItem.vala:348
+msgid "Show Hidden Files:"
+msgstr "Näytä piilotetut tiedostot:"
+
+#: lib/Items/FileDockItem.vala:411
+msgid "_Open"
+msgstr "_Avaa"
+
+#: lib/Items/FileDockItem.vala:415
+msgid "Open Containing _Folder"
+msgstr "Näy_tä kansiossa"
+
+#: lib/Items/FileDockItem.vala:550 lib/Items/FileDockItem.vala:552
+msgid "Empty Directory"
+msgstr "Tyhjä hakemisto"
+
+#: lib/Items/PlaceholderDockItem.vala:37
+msgid "Drop applications or files here"
+msgstr "Pudota sovellukset tai tiedostot tähän"
+
+#: lib/Items/PlankDockItem.vala:66
+msgid "Get _Help Online..."
+msgstr "_Hae apua verkosta..."
+
+#: lib/Items/PlankDockItem.vala:70
+msgid "_Translate This Application..."
+msgstr "Kää_nnä tämä ohjelma..."
+
+#: lib/Items/PlankDockItem.vala:76
+msgid "_Preferences"
+msgstr "_Asetukset"
+
+#: lib/Items/PlankDockItem.vala:80
+msgid "_About"
+msgstr "_Tietoja"
+
+#: lib/Items/PlankDockItem.vala:88
+msgid "_Quit"
+msgstr "_Lopeta"
+
+#: lib/Widgets/PreferencesWindow.vala:117
+msgid "Preferences"
+msgstr "Asetukset"
+
+#~ msgid "dock"
+#~ msgstr "telakka"
+
+#~ msgid "launch"
+#~ msgstr "käynnistys"
+
+#~ msgid "panel"
+#~ msgstr "paneeli"
+
+#~ msgid "start"
+#~ msgstr "käynnistä"
+
+#~ msgid "The Plank Reloaded Developers"
+#~ msgstr "Plank Reloaded -kehittäjät"
