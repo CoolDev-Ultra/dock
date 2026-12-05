@@ -22,6 +22,8 @@ namespace Docky {
     private Gtk.Switch wifi_switch;
     private Gtk.Switch airplane_switch;
     private Gtk.Label wifi_status_label;
+    private Gtk.Box wifi_list_box;
+    private Gtk.ScrolledWindow wifi_scroll;
     private bool updating = false;
     private int natural_height = 0;
 
@@ -70,6 +72,21 @@ namespace Docky {
       airplane_row.pack_start (airplane_label, true, true, 0);
       airplane_row.pack_end (airplane_switch, false, false, 0);
       vbox.pack_start (airplane_row, false, false, 0);
+
+      vbox.pack_start (new Gtk.Separator (Gtk.Orientation.HORIZONTAL), false, false, 2);
+
+      var list_header = new Gtk.Label (_("Available Networks"));
+      list_header.halign = Gtk.Align.START;
+      vbox.pack_start (list_header, false, false, 0);
+
+      wifi_scroll = new Gtk.ScrolledWindow (null, null);
+      wifi_scroll.set_policy (Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC);
+      wifi_scroll.set_min_content_height (140);
+      wifi_scroll.set_max_content_height (180);
+
+      wifi_list_box = new Gtk.Box (Gtk.Orientation.VERTICAL, 2);
+      wifi_scroll.add (wifi_list_box);
+      vbox.pack_start (wifi_scroll, true, true, 0);
 
       wifi_switch.notify["active"].connect (() => {
         if (updating) return;
@@ -137,7 +154,87 @@ namespace Docky {
         wifi_status_label.set_text (_("Disconnected"));
       }
 
+      populate_wifi_list (wifi_on && !airplane_on);
+
       updating = false;
+    }
+
+    private void populate_wifi_list (bool show_networks) {
+      foreach (var child in wifi_list_box.get_children ()) {
+        wifi_list_box.remove (child);
+      }
+
+      if (!show_networks) {
+        var off_label = new Gtk.Label (_("Wi-Fi disabled"));
+        off_label.get_style_context ().add_class ("dim-label");
+        wifi_list_box.pack_start (off_label, false, false, 6);
+        wifi_list_box.show_all ();
+        return;
+      }
+
+      var seen = new GLib.GenericSet<string> (str_hash, str_equal);
+      string stdout_str;
+      try {
+        if (Process.spawn_command_line_sync ("nmcli -t -f active,ssid,signal,security dev wifi list", out stdout_str)) {
+          foreach (var line in stdout_str.split ("\n")) {
+            if (line.strip ().length == 0) continue;
+            var parts = line.split (":", 4);
+            if (parts.length < 3) continue;
+
+            bool is_active = (parts[0] == "yes");
+            string net_ssid = parts[1].strip ();
+            if (net_ssid.length == 0 || seen.contains (net_ssid)) continue;
+            seen.add (net_ssid);
+
+            int signal = int.parse (parts[2]);
+            string sec = parts.length >= 4 ? parts[3].strip () : "";
+            bool secured = (sec.length > 0 && sec != "--");
+
+            var row_box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 6);
+            string sig_icon_name = signal >= 75 ? "network-wireless-signal-excellent-symbolic"
+              : signal >= 50 ? "network-wireless-signal-good-symbolic"
+              : signal >= 25 ? "network-wireless-signal-ok-symbolic"
+              : "network-wireless-signal-weak-symbolic";
+            var sig_icon = new Gtk.Image.from_icon_name (sig_icon_name, Gtk.IconSize.MENU);
+            row_box.pack_start (sig_icon, false, false, 0);
+
+            var name_label = new Gtk.Label (is_active ? "%s ✓".printf (net_ssid) : net_ssid);
+            name_label.halign = Gtk.Align.START;
+            name_label.ellipsize = Pango.EllipsizeMode.END;
+            row_box.pack_start (name_label, true, true, 0);
+
+            if (secured) {
+              var lock_icon = new Gtk.Image.from_icon_name ("network-wireless-encrypted-symbolic", Gtk.IconSize.MENU);
+              row_box.pack_end (lock_icon, false, false, 0);
+            }
+
+            var btn = new Gtk.Button ();
+            btn.relief = Gtk.ReliefStyle.NONE;
+            btn.add (row_box);
+            string target_ssid = net_ssid;
+            btn.clicked.connect (() => {
+              run_nmcli ("dev wifi connect \"%s\"".printf (target_ssid.replace ("\"", "\\\"")));
+              Timeout.add (1000, () => {
+                refresh ();
+                network_changed ();
+                return Source.REMOVE;
+              });
+            });
+
+            wifi_list_box.pack_start (btn, false, false, 0);
+          }
+        }
+      } catch (Error e) {
+        warning ("Failed to list Wi-Fi networks: %s", e.message);
+      }
+
+      if (seen.length == 0) {
+        var empty_label = new Gtk.Label (_("No networks found"));
+        empty_label.get_style_context ().add_class ("dim-label");
+        wifi_list_box.pack_start (empty_label, false, false, 6);
+      }
+
+      wifi_list_box.show_all ();
     }
 
     private static void run_nmcli (string args) {

@@ -19,7 +19,7 @@ using Plank;
 
 namespace Docky {
   public class SysTrayPopup : Gtk.Window {
-    private Gtk.Box items_box;
+    private Gtk.FlowBox items_box;
     private int natural_height = 0;
 
     public SysTrayPopup () {
@@ -41,7 +41,12 @@ namespace Docky {
 
       vbox.pack_start (new Gtk.Separator (Gtk.Orientation.HORIZONTAL), false, false, 0);
 
-      items_box = new Gtk.Box (Gtk.Orientation.VERTICAL, 4);
+      items_box = new Gtk.FlowBox ();
+      items_box.selection_mode = Gtk.SelectionMode.NONE;
+      items_box.max_children_per_line = 6;
+      items_box.column_spacing = 6;
+      items_box.row_spacing = 6;
+      items_box.homogeneous = true;
       vbox.pack_start (items_box, true, true, 0);
 
       populate_items ();
@@ -88,15 +93,8 @@ namespace Docky {
         string item;
         while (iter.next ("s", out item)) {
           count++;
-          var btn = new Gtk.Button.with_label (item);
-          btn.relief = Gtk.ReliefStyle.NONE;
-          btn.halign = Gtk.Align.FILL;
-          string captured = item;
-          btn.clicked.connect (() => {
-            activate_sni_item (captured);
-            this.destroy ();
-          });
-          items_box.pack_start (btn, false, false, 0);
+          var widget = create_item_widget (conn, item);
+          items_box.add (widget);
         }
       } catch (Error e) {
         // StatusNotifierWatcher not running or unavailable
@@ -105,11 +103,149 @@ namespace Docky {
       if (count == 0) {
         var empty_label = new Gtk.Label (_("No tray items"));
         empty_label.get_style_context ().add_class ("dim-label");
-        items_box.pack_start (empty_label, false, false, 4);
+        items_box.add (empty_label);
       }
     }
 
-    private static void activate_sni_item (string service_and_path) {
+    private Gtk.Widget create_item_widget (DBusConnection conn, string service_and_path) {
+      var parts = service_and_path.split ("/", 2);
+      string bus_name = parts[0];
+      string obj_path = parts.length > 1 ? "/" + parts[1] : "/StatusNotifierItem";
+
+      string tooltip = bus_name;
+      Gtk.Image? image = null;
+
+      try {
+        var props_res = conn.call_sync (
+          bus_name,
+          obj_path,
+          "org.freedesktop.DBus.Properties",
+          "GetAll",
+          new Variant ("(s)", "org.kde.StatusNotifierItem"),
+          new VariantType ("(a{sv})"),
+          DBusCallFlags.NONE,
+          1000
+        );
+
+        Variant dict;
+        props_res.get ("(@a{sv})", out dict);
+
+        var title_v = dict.lookup_value ("Title", VariantType.STRING);
+        if (title_v != null && title_v.get_string ().length > 0) {
+          tooltip = title_v.get_string ();
+        } else {
+          var id_v = dict.lookup_value ("Id", VariantType.STRING);
+          if (id_v != null && id_v.get_string ().length > 0) {
+            tooltip = id_v.get_string ();
+          }
+        }
+
+        var icon_name_v = dict.lookup_value ("IconName", VariantType.STRING);
+        if (icon_name_v != null && icon_name_v.get_string ().length > 0) {
+          string icon_name = icon_name_v.get_string ();
+          if (FileUtils.test (icon_name, FileTest.EXISTS)) {
+            try {
+              var pb = new Gdk.Pixbuf.from_file_at_scale (icon_name, 24, 24, true);
+              image = new Gtk.Image.from_pixbuf (pb);
+            } catch (Error e) {
+              // Ignore
+            }
+          } else {
+            image = new Gtk.Image.from_icon_name (icon_name, Gtk.IconSize.LARGE_TOOLBAR);
+            image.set_pixel_size (24);
+          }
+        }
+
+        if (image == null) {
+          var pixmap_v = dict.lookup_value ("IconPixmap", new VariantType ("a(iiay)"));
+          if (pixmap_v != null) {
+            var pb = pixbuf_from_sni_pixmap (pixmap_v);
+            if (pb != null) {
+              image = new Gtk.Image.from_pixbuf (pb);
+            }
+          }
+        }
+      } catch (Error e) {
+        // Fallback to generic icon
+      }
+
+      if (image == null) {
+        image = new Gtk.Image.from_icon_name ("application-x-executable-symbolic", Gtk.IconSize.LARGE_TOOLBAR);
+        image.set_pixel_size (24);
+      }
+
+      var btn = new Gtk.Button ();
+      btn.relief = Gtk.ReliefStyle.NONE;
+      btn.set_image (image);
+      btn.set_tooltip_text (tooltip);
+      btn.set_size_request (36, 36);
+
+      string captured = service_and_path;
+      btn.button_press_event.connect ((event) => {
+        int rx = (int) event.x_root;
+        int ry = (int) event.y_root;
+        if (event.button == 1) {
+          call_sni_method (captured, "Activate", rx, ry);
+          this.destroy ();
+          return true;
+        } else if (event.button == 3) {
+          call_sni_method (captured, "ContextMenu", rx, ry);
+          return true;
+        }
+        return false;
+      });
+
+      return btn;
+    }
+
+    private static Gdk.Pixbuf? pixbuf_from_sni_pixmap (Variant pixmap_array) {
+      int best_w = 0;
+      int best_h = 0;
+      Variant? best_bytes = null;
+
+      var iter = pixmap_array.iterator ();
+      int w, h;
+      Variant bytes_v;
+      while (iter.next ("(ii@ay)", out w, out h, out bytes_v)) {
+        if (w > 0 && h > 0 && w >= best_w) {
+          best_w = w;
+          best_h = h;
+          best_bytes = bytes_v;
+        }
+      }
+
+      if (best_bytes == null || best_w <= 0 || best_h <= 0) {
+        return null;
+      }
+
+      unowned uint8[] raw = (uint8[]) best_bytes.get_data ();
+      int expected = best_w * best_h * 4;
+      if (raw.length < expected) {
+        return null;
+      }
+
+      // Convert ARGB32 (big-endian) to RGBA (GdkPixbuf)
+      var rgba = new uint8[expected];
+      for (int i = 0; i < expected; i += 4) {
+        rgba[i]     = raw[i + 1]; // R
+        rgba[i + 1] = raw[i + 2]; // G
+        rgba[i + 2] = raw[i + 3]; // B
+        rgba[i + 3] = raw[i];     // A
+      }
+
+      var pb = new Gdk.Pixbuf.from_data (
+        (owned) rgba,
+        Gdk.Colorspace.RGB,
+        true,
+        8,
+        best_w,
+        best_h,
+        best_w * 4
+      );
+      return pb.scale_simple (24, 24, Gdk.InterpType.BILINEAR);
+    }
+
+    private static void call_sni_method (string service_and_path, string method, int x, int y) {
       var parts = service_and_path.split ("/", 2);
       string bus_name = parts[0];
       string obj_path = parts.length > 1 ? "/" + parts[1] : "/StatusNotifierItem";
@@ -119,14 +255,14 @@ namespace Docky {
           bus_name,
           obj_path,
           "org.kde.StatusNotifierItem",
-          "Activate",
-          new Variant ("(ii)", 0, 0),
+          method,
+          new Variant ("(ii)", x, y),
           null,
           DBusCallFlags.NONE,
           1000
         );
       } catch (Error e) {
-        warning ("Failed to activate tray item %s: %s", service_and_path, e.message);
+        warning ("Failed to call %s on tray item %s: %s", method, service_and_path, e.message);
       }
     }
   }

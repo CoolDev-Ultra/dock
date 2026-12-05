@@ -43,6 +43,7 @@ namespace Docky {
     private const uint UPDATE_INTERVAL = 20; // seconds
 
     private IUPower? upower;
+    private BatteryBrightnessPopup? brightness_popup = null;
     private IUPowerDevice? power_device;
     private Cancellable? dbus_cancellable = null;
     private uint timer_id = 0;
@@ -247,6 +248,54 @@ namespace Docky {
       Icon = power_device.icon_name;
       Text = "%i%%".printf((int) power_device.percentage);
       return true;
+    }
+
+    protected override AnimationType on_clicked(PopupButton button, Gdk.ModifierType mod, uint32 event_time) {
+      if (button != PopupButton.LEFT) {
+        return AnimationType.NONE;
+      }
+
+      if (brightness_popup == null) {
+        int x, y;
+        brightness_popup = new BatteryBrightnessPopup();
+        brightness_popup.get_position(out x, out y);
+
+        var controller = get_dock();
+        if (controller != null) {
+          var position = controller.prefs.Position;
+          var adjustment = controller.prefs.IconSize * 2;
+
+          switch (position) {
+          default:
+          case Gtk.PositionType.BOTTOM:
+            adjustment += brightness_popup.get_natural_height();
+            brightness_popup.move(x, y - adjustment);
+            break;
+          case Gtk.PositionType.TOP:
+            brightness_popup.move(x, y + adjustment);
+            break;
+          case Gtk.PositionType.LEFT:
+            brightness_popup.move(x + adjustment, y);
+            break;
+          case Gtk.PositionType.RIGHT:
+            brightness_popup.move(x - adjustment, y);
+            break;
+          }
+        } else {
+          brightness_popup.move(x, y - 150);
+        }
+
+        brightness_popup.destroy.connect(() => {
+          brightness_popup = null;
+        });
+
+        brightness_popup.show_all();
+      } else {
+        brightness_popup.destroy();
+        brightness_popup = null;
+      }
+
+      return AnimationType.NONE;
     }
   }
 }
